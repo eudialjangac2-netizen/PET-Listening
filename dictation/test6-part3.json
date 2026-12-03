@@ -1,0 +1,310 @@
+{
+  "id": "test6-part3",
+  "segments": [
+    {
+      "start": 40.85,
+      "end": 45.15,
+      "text": "OK everyone, listen carefully as I need to give you some information about the geography trip.",
+      "vi": "Được rồi mọi người, hãy lắng nghe cẩn thận vì cô cần đưa cho các em một số thông tin về chuyến đi địa lý.",
+      "vocab": [
+        {
+          "w": "carefully",
+          "ipa": "/ˈkeəfəli/",
+          "vi": "cẩn thận"
+        },
+        {
+          "w": "geography",
+          "ipa": "/dʒiˈɒɡrəfi/",
+          "vi": "môn địa lý"
+        }
+      ]
+    },
+    {
+      "start": 49.5,
+      "end": 64.41,
+      "text": "First of all it is no longer on Monday 13th June, it is on Wednesday 14th, sorry I mean Wednesday 15th June.",
+      "vi": "Trước hết, chuyến đi không còn vào thứ Hai ngày 13 tháng Sáu nữa mà là thứ Tư ngày 14, xin lỗi cô muốn nói là thứ Tư ngày 15 tháng Sáu.",
+      "vocab": [
+        {
+          "w": "no longer",
+          "ipa": "/nəʊ ˈlɒŋɡə/",
+          "vi": "không còn nữa"
+        }
+      ]
+    },
+    {
+      "start": 64.91,
+      "end": 73.35,
+      "text": "So please make sure you have the new date in your diary.",
+      "vi": "Vì vậy hãy chắc chắn rằng các em ghi ngày mới vào sổ.",
+      "vocab": [
+        {
+          "w": "diary",
+          "ipa": "/ˈdaɪəri/",
+          "vi": "sổ ghi lịch"
+        }
+      ]
+    },
+    {
+      "start": 74.33,
+      "end": 78.97,
+      "text": "As you know we will be walking up quite a high mountain.",
+      "vi": "Như các em biết, chúng ta sẽ đi bộ lên một ngọn núi khá cao.",
+      "vocab": [
+        {
+          "w": "mountain",
+          "ipa": "/ˈmaʊntɪn/",
+          "vi": "ngọn núi"
+        }
+      ]
+    },
+    {
+      "start": 80.22,
+      "end": 84.7,
+      "text": "Well, actually it's not really a mountain, it's a very high hill.",
+      "vi": "À, thật ra nó không hẳn là núi, mà là một ngọn đồi rất cao.",
+      "vocab": [
+        {
+          "w": "hill",
+          "ipa": "/hɪl/",
+          "vi": "ngọn đồi"
+        }
+      ]
+    },
+    {
+      "start": 85.32,
+      "end": 88.55,
+      "text": "You will be put into groups.",
+      "vi": "Các em sẽ được chia thành các nhóm.",
+      "vocab": [
+        {
+          "w": "be put into groups",
+          "ipa": "/bi pʊt ˈɪntuː ɡruːps/",
+          "vi": "được chia nhóm"
+        }
+      ]
+    },
+    {
+      "start": 88.66,
+      "end": 101.98,
+      "text": "You need to work together as a team to find your way to the meeting point at the end of the walk.",
+      "vi": "Các em cần làm việc cùng nhau như một đội để tìm đường đến điểm tập trung ở cuối chặng đường.",
+      "vocab": [
+        {
+          "w": "meeting point",
+          "ipa": "/ˈmiːtɪŋ pɔɪnt/",
+          "vi": "điểm tập trung"
+        },
+        {
+          "w": "find your way",
+          "ipa": "/faɪnd jɔː weɪ/",
+          "vi": "tìm đường"
+        }
+      ]
+    },
+    {
+      "start": 102.93,
+      "end": 106.36,
+      "text": "There will be no technology for you to use.",
+      "vi": "Sẽ không có công nghệ nào để các em sử dụng.",
+      "vocab": [
+        {
+          "w": "technology",
+          "ipa": "/tekˈnɒlədʒi/",
+          "vi": "công nghệ"
+        }
+      ]
+    },
+    {
+      "start": 107.25,
+      "end": 111.18,
+      "text": "You will have to use the map that each group will be given.",
+      "vi": "Các em sẽ phải dùng bản đồ mà mỗi nhóm được phát.",
+      "vocab": [
+        {
+          "w": "map",
+          "ipa": "/mæp/",
+          "vi": "bản đồ"
+        }
+      ]
+    },
+    {
+      "start": 111.85,
+      "end": 115.88,
+      "text": "As I mentioned before, it's quite a difficult walk.",
+      "vi": "Như cô đã nhắc trước đó, đây là chặng đường khá khó.",
+      "vocab": [
+        {
+          "w": "mention",
+          "ipa": "/ˈmenʃən/",
+          "vi": "nhắc đến"
+        }
+      ]
+    },
+    {
+      "start": 116.62,
+      "end": 129.67,
+      "text": "The coach will drive you to the bottom of the hill which is about 12 kilometres from our school and then you will have to walk the four kilometres to the top.",
+      "vi": "Xe khách sẽ chở các em đến chân đồi, cách trường khoảng 12 ki-lô-mét, rồi các em sẽ phải đi bộ bốn ki-lô-mét lên đỉnh.",
+      "vocab": [
+        {
+          "w": "kilometre",
+          "ipa": "/ˈkɪləmiːtə/",
+          "vi": "ki-lô-mét"
+        },
+        {
+          "w": "the bottom of",
+          "ipa": "/ðə ˈbɒtəm əv/",
+          "vi": "chân (đồi)"
+        }
+      ]
+    },
+    {
+      "start": 130.58,
+      "end": 139.27,
+      "text": "Don't worry there is actually a car park near the top so you won't have to walk all the way back down again.",
+      "vi": "Đừng lo, thật ra có một bãi đỗ xe gần đỉnh nên các em sẽ không phải đi bộ xuống lại.",
+      "vocab": [
+        {
+          "w": "car park",
+          "ipa": "/kɑː pɑːk/",
+          "vi": "bãi đỗ xe"
+        }
+      ]
+    },
+    {
+      "start": 140.27,
+      "end": 144.18,
+      "text": "We wouldn't make you walk 8 kilometres in one day.",
+      "vi": "Chúng ta sẽ không bắt các em đi bộ 8 ki-lô-mét trong một ngày."
+    },
+    {
+      "start": 145.3,
+      "end": 151.78,
+      "text": "There will be a doctor with you at all times to help anyone who might feel unwell.",
+      "vi": "Sẽ có một bác sĩ đi cùng các em mọi lúc để giúp bất kỳ ai cảm thấy không khỏe.",
+      "vocab": [
+        {
+          "w": "unwell",
+          "ipa": "/ʌnˈwel/",
+          "vi": "không khỏe"
+        }
+      ]
+    },
+    {
+      "start": 152.42,
+      "end": 165.1,
+      "text": "It'll be easy to see him as he will be walking with Mrs Jackson and he will be wearing a bright orange coat.",
+      "vi": "Sẽ dễ nhìn thấy bác ấy vì bác sẽ đi cùng cô Jackson và mặc một chiếc áo khoác màu cam sáng.",
+      "vocab": [
+        {
+          "w": "bright orange",
+          "ipa": "/braɪt ˈɒrɪndʒ/",
+          "vi": "màu cam sáng"
+        },
+        {
+          "w": "coat",
+          "ipa": "/kəʊt/",
+          "vi": "áo khoác"
+        }
+      ]
+    },
+    {
+      "start": 165.45,
+      "end": 171.23,
+      "text": "His name is Mr Walsh, that's W-A-L-S-H.",
+      "vi": "Bác ấy tên là ông Walsh, đánh vần là W-A-L-S-H."
+    },
+    {
+      "start": 172.17,
+      "end": 175.86,
+      "text": "Don't forget to drink lots of water during the walk.",
+      "vi": "Đừng quên uống thật nhiều nước trong suốt chuyến đi bộ."
+    },
+    {
+      "start": 176.76,
+      "end": 194.92,
+      "text": "Now on the subject of keeping safe and well, it's a good idea to wear a sun hat but most important of all you need to make sure that you are wearing comfortable boots as you won't be walking on easy paths.",
+      "vi": "Còn về chuyện giữ an toàn và sức khỏe, nên đội mũ che nắng, nhưng quan trọng nhất là các em phải chắc chắn đi giày bốt thoải mái vì các em sẽ không đi trên đường dễ đi.",
+      "vocab": [
+        {
+          "w": "sun hat",
+          "ipa": "/sʌn hæt/",
+          "vi": "mũ che nắng"
+        },
+        {
+          "w": "boots",
+          "ipa": "/buːts/",
+          "vi": "giày bốt"
+        },
+        {
+          "w": "path",
+          "ipa": "/pɑːθ/",
+          "vi": "đường mòn"
+        }
+      ]
+    },
+    {
+      "start": 195.5,
+      "end": 197.98,
+      "text": "No sandals or beach shoes.",
+      "vi": "Không đi dép sandal hay giày đi biển.",
+      "vocab": [
+        {
+          "w": "sandals",
+          "ipa": "/ˈsændlz/",
+          "vi": "dép quai hậu"
+        }
+      ]
+    },
+    {
+      "start": 198.47,
+      "end": 205.52,
+      "text": "We will have a packed lunch half way through the walk and drinks and cake at the end in the cafe.",
+      "vi": "Chúng ta sẽ ăn trưa mang theo giữa chặng đường, và uống nước, ăn bánh ở quán cà phê vào cuối chuyến đi.",
+      "vocab": [
+        {
+          "w": "packed lunch",
+          "ipa": "/pækt lʌntʃ/",
+          "vi": "bữa trưa mang theo"
+        },
+        {
+          "w": "half way",
+          "ipa": "/hɑːf weɪ/",
+          "vi": "giữa chừng"
+        }
+      ]
+    },
+    {
+      "start": 206.52,
+      "end": 216.44,
+      "text": "The coach will collect us at about 6 p.m., so if there's no heavy traffic, we should be back at school at 7 p.m.",
+      "vi": "Xe khách sẽ đón chúng ta vào khoảng 6 giờ chiều, nên nếu không kẹt xe, chúng ta sẽ về đến trường lúc 7 giờ tối.",
+      "vocab": [
+        {
+          "w": "collect",
+          "ipa": "/kəˈlekt/",
+          "vi": "đón"
+        },
+        {
+          "w": "traffic",
+          "ipa": "/ˈtræfɪk/",
+          "vi": "giao thông"
+        }
+      ]
+    },
+    {
+      "start": 217.07,
+      "end": 219.5,
+      "text": "Now are there any questions?",
+      "vi": "Bây giờ các em có câu hỏi nào không?",
+      "vocab": [
+        {
+          "w": "question",
+          "ipa": "/ˈkwestʃən/",
+          "vi": "câu hỏi"
+        }
+      ]
+    }
+  ]
+}
