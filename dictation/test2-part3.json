@@ -1,0 +1,293 @@
+{
+  "id": "test2-part3",
+  "segments": [
+    {
+      "start": 41.0,
+      "end": 45.66,
+      "text": "Good morning everyone.",
+      "vi": "Chào buổi sáng mọi người."
+    },
+    {
+      "start": 50.78,
+      "end": 56.5,
+      "text": "I want to tell you about the school trip to the castle next week.",
+      "vi": "Thầy muốn kể cho các em nghe về chuyến đi thực tế đến lâu đài vào tuần tới.",
+      "vocab": [
+        {
+          "w": "school trip",
+          "ipa": "/skuːl trɪp/",
+          "vi": "chuyến đi của trường"
+        },
+        {
+          "w": "castle",
+          "ipa": "/ˈkɑːsəl/",
+          "vi": "lâu đài"
+        }
+      ]
+    },
+    {
+      "start": 56.92,
+      "end": 64.15,
+      "text": "The coach will be leaving the school at 9.10 so you all need to be there at 8.40 and no later.",
+      "vi": "Xe khách sẽ rời trường lúc 9 giờ 10, nên tất cả các em cần có mặt lúc 8 giờ 40, không được muộn hơn.",
+      "vocab": [
+        {
+          "w": "coach",
+          "ipa": "/kəʊtʃ/",
+          "vi": "xe khách đường dài"
+        },
+        {
+          "w": "no later",
+          "ipa": "/nəʊ ˈleɪtə/",
+          "vi": "không muộn hơn"
+        }
+      ]
+    },
+    {
+      "start": 64.61,
+      "end": 67.48,
+      "text": "If anyone is late we will not wait for you.",
+      "vi": "Nếu ai đến muộn, chúng ta sẽ không đợi.",
+      "vocab": [
+        {
+          "w": "wait for",
+          "ipa": "/weɪt fɔː/",
+          "vi": "chờ đợi"
+        }
+      ]
+    },
+    {
+      "start": 68.29,
+      "end": 79.4,
+      "text": "We will be doing all sorts of activities during the day but don't forget that you will be doing a project on the castle so you need to bring a book, I mean a notebook with you.",
+      "vi": "Chúng ta sẽ làm đủ loại hoạt động trong ngày, nhưng đừng quên các em sẽ làm một dự án về lâu đài, nên cần mang theo một quyển sách, à thầy muốn nói là một quyển vở.",
+      "vocab": [
+        {
+          "w": "all sorts of",
+          "ipa": "/ɔːl sɔːts əv/",
+          "vi": "đủ loại"
+        },
+        {
+          "w": "notebook",
+          "ipa": "/ˈnəʊtbʊk/",
+          "vi": "quyển vở"
+        }
+      ]
+    },
+    {
+      "start": 80.24,
+      "end": 85.38,
+      "text": "Don't worry about bringing a camera as on the last trip two people lost their cameras.",
+      "vi": "Đừng lo chuyện mang máy ảnh, vì chuyến đi trước có hai bạn làm mất máy ảnh.",
+      "vocab": [
+        {
+          "w": "camera",
+          "ipa": "/ˈkæmərə/",
+          "vi": "máy ảnh"
+        },
+        {
+          "w": "lose (lost)",
+          "ipa": "/luːz/",
+          "vi": "làm mất"
+        }
+      ]
+    },
+    {
+      "start": 86.01,
+      "end": 89.55,
+      "text": "You can always use your phones if you want to take pictures.",
+      "vi": "Các em luôn có thể dùng điện thoại nếu muốn chụp ảnh.",
+      "vocab": [
+        {
+          "w": "take pictures",
+          "ipa": "/teɪk ˈpɪktʃəz/",
+          "vi": "chụp ảnh"
+        }
+      ]
+    },
+    {
+      "start": 90.21,
+      "end": 93.41,
+      "text": "We should arrive at the castle by 9.45.",
+      "vi": "Chúng ta sẽ đến lâu đài vào khoảng 9 giờ 45.",
+      "vocab": [
+        {
+          "w": "arrive at",
+          "ipa": "/əˈraɪv æt/",
+          "vi": "đến (một nơi)"
+        }
+      ]
+    },
+    {
+      "start": 93.84,
+      "end": 106.41,
+      "text": "We won't be going on a guided tour because I know how bored you all get, so, instead, we will go to the gardens where we will have a special painting class; the gardens are very beautiful.",
+      "vi": "Chúng ta sẽ không đi tham quan có hướng dẫn viên vì thầy biết các em chán thế nào, thay vào đó chúng ta sẽ đến khu vườn để học một lớp vẽ đặc biệt; khu vườn rất đẹp.",
+      "vocab": [
+        {
+          "w": "guided tour",
+          "ipa": "/ˈɡaɪdɪd tʊə/",
+          "vi": "chuyến tham quan có hướng dẫn"
+        },
+        {
+          "w": "bored",
+          "ipa": "/bɔːd/",
+          "vi": "chán"
+        },
+        {
+          "w": "instead",
+          "ipa": "/ɪnˈsted/",
+          "vi": "thay vào đó"
+        }
+      ]
+    },
+    {
+      "start": 107.16,
+      "end": 111.25,
+      "text": "All your paintings will be exhibited in the school hall next week.",
+      "vi": "Tất cả tranh của các em sẽ được trưng bày trong hội trường của trường vào tuần sau.",
+      "vocab": [
+        {
+          "w": "exhibit",
+          "ipa": "/ɪɡˈzɪbɪt/",
+          "vi": "trưng bày"
+        },
+        {
+          "w": "hall",
+          "ipa": "/hɔːl/",
+          "vi": "hội trường"
+        }
+      ]
+    },
+    {
+      "start": 112.09,
+      "end": 118.34,
+      "text": "After lunch you can have a look around the castle for an hour which will be followed by a special treat.",
+      "vi": "Sau bữa trưa các em có thể đi xem quanh lâu đài trong một giờ, sau đó là một điều bất ngờ thú vị.",
+      "vocab": [
+        {
+          "w": "look around",
+          "ipa": "/lʊk əˈraʊnd/",
+          "vi": "đi xem quanh"
+        },
+        {
+          "w": "treat",
+          "ipa": "/triːt/",
+          "vi": "điều thú vị, món quà"
+        }
+      ]
+    },
+    {
+      "start": 118.51,
+      "end": 124.79,
+      "text": "No that doesn't mean you will go and eat cake, we will be going on a boat down the river.",
+      "vi": "Không, không có nghĩa là các em sẽ đi ăn bánh, chúng ta sẽ đi thuyền xuôi theo dòng sông.",
+      "vocab": [
+        {
+          "w": "boat",
+          "ipa": "/bəʊt/",
+          "vi": "thuyền"
+        },
+        {
+          "w": "river",
+          "ipa": "/ˈrɪvə/",
+          "vi": "con sông"
+        }
+      ]
+    },
+    {
+      "start": 125.17,
+      "end": 128.77,
+      "text": "I know that this is a trip that you will really enjoy.",
+      "vi": "Thầy biết đây là chuyến đi mà các em sẽ rất thích.",
+      "vocab": [
+        {
+          "w": "enjoy",
+          "ipa": "/ɪnˈdʒɔɪ/",
+          "vi": "thích, tận hưởng"
+        }
+      ]
+    },
+    {
+      "start": 129.63,
+      "end": 137.56,
+      "text": "Now those projects I mentioned earlier will be marked by Friday afternoon so they all need to be handed in by Tuesday afternoon.",
+      "vi": "Còn những dự án thầy đã nhắc lúc nãy sẽ được chấm vào chiều thứ Sáu, nên tất cả phải nộp vào chiều thứ Ba.",
+      "vocab": [
+        {
+          "w": "mark",
+          "ipa": "/mɑːk/",
+          "vi": "chấm điểm"
+        },
+        {
+          "w": "hand in",
+          "ipa": "/hænd ɪn/",
+          "vi": "nộp bài"
+        }
+      ]
+    },
+    {
+      "start": 137.91,
+      "end": 139.86,
+      "text": "Not Wednesday morning!",
+      "vi": "Không phải sáng thứ Tư!"
+    },
+    {
+      "start": 140.21,
+      "end": 145.29,
+      "text": "Us poor teachers have lots to do so you must hand your projects in on time.",
+      "vi": "Các giáo viên tội nghiệp chúng thầy có rất nhiều việc phải làm nên các em phải nộp dự án đúng hạn.",
+      "vocab": [
+        {
+          "w": "on time",
+          "ipa": "/ɒn taɪm/",
+          "vi": "đúng giờ"
+        }
+      ]
+    },
+    {
+      "start": 146.13,
+      "end": 157.05,
+      "text": "If you want more information to help you write your projects, you can look on the castle website which is www dot arundel dot castle dot com.",
+      "vi": "Nếu muốn có thêm thông tin để viết dự án, các em có thể xem trang web của lâu đài, đó là www chấm arundel chấm castle chấm com.",
+      "vocab": [
+        {
+          "w": "website",
+          "ipa": "/ˈwebsaɪt/",
+          "vi": "trang web"
+        },
+        {
+          "w": "information",
+          "ipa": "/ˌɪnfəˈmeɪʃən/",
+          "vi": "thông tin"
+        }
+      ]
+    },
+    {
+      "start": 157.51,
+      "end": 161.85,
+      "text": "I'll spell that for you, that's A-R-U-N-D-E-L.",
+      "vi": "Thầy sẽ đánh vần cho các em, đó là A-R-U-N-D-E-L.",
+      "vocab": [
+        {
+          "w": "spell",
+          "ipa": "/spel/",
+          "vi": "đánh vần"
+        }
+      ]
+    },
+    {
+      "start": 161.87,
+      "end": 166.2,
+      "text": "OK, you can go to your lessons now.",
+      "vi": "Được rồi, các em có thể về lớp học bây giờ.",
+      "vocab": [
+        {
+          "w": "lesson",
+          "ipa": "/ˈlesən/",
+          "vi": "tiết học"
+        }
+      ]
+    }
+  ]
+}
