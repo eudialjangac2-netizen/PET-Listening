@@ -1,0 +1,353 @@
+{
+  "id": "test3-part3",
+  "segments": [
+    {
+      "start": 41.3,
+      "end": 46.18,
+      "text": "Hi everyone.",
+      "vi": "Chào mọi người."
+    },
+    {
+      "start": 51.29,
+      "end": 55.82,
+      "text": "I'm going to tell you all about my wonderful trip to Venice last week.",
+      "vi": "Mình sẽ kể cho các bạn nghe về chuyến đi Venice tuyệt vời của mình tuần trước.",
+      "vocab": [
+        {
+          "w": "wonderful",
+          "ipa": "/ˈwʌndəfəl/",
+          "vi": "tuyệt vời"
+        }
+      ]
+    },
+    {
+      "start": 56.14,
+      "end": 57.49,
+      "text": "I went with my family.",
+      "vi": "Mình đi cùng gia đình."
+    },
+    {
+      "start": 57.77,
+      "end": 60.87,
+      "text": "We arrived on Saturday morning at about 10 a.m.",
+      "vi": "Chúng mình đến vào sáng thứ Bảy lúc khoảng 10 giờ sáng.",
+      "vocab": [
+        {
+          "w": "arrive",
+          "ipa": "/əˈraɪv/",
+          "vi": "đến nơi"
+        }
+      ]
+    },
+    {
+      "start": 61.55,
+      "end": 70.66,
+      "text": "It's very easy to get from the airport to Venice as you can either go by train or bus from the airport or you can do it the more romantic way which is by boat.",
+      "vi": "Từ sân bay đến Venice rất dễ, vì bạn có thể đi tàu hoặc xe buýt từ sân bay, hoặc đi theo cách lãng mạn hơn là đi thuyền.",
+      "vocab": [
+        {
+          "w": "romantic",
+          "ipa": "/rəʊˈmæntɪk/",
+          "vi": "lãng mạn"
+        },
+        {
+          "w": "airport",
+          "ipa": "/ˈeəpɔːt/",
+          "vi": "sân bay"
+        }
+      ]
+    },
+    {
+      "start": 72.39,
+      "end": 79.25,
+      "text": "The boats are called vaporetti and they are very long and narrow so that they can sail down the canals easily.",
+      "vi": "Những chiếc thuyền gọi là vaporetti, rất dài và hẹp để có thể dễ dàng chạy dọc các kênh đào.",
+      "vocab": [
+        {
+          "w": "narrow",
+          "ipa": "/ˈnærəʊ/",
+          "vi": "hẹp"
+        },
+        {
+          "w": "canal",
+          "ipa": "/kəˈnæl/",
+          "vi": "kênh đào"
+        }
+      ]
+    },
+    {
+      "start": 79.85,
+      "end": 85.79,
+      "text": "The wonderful thing about going by boat is that you can see a lot of the city before you've even checked in to your hotel.",
+      "vi": "Điều tuyệt vời khi đi bằng thuyền là bạn có thể ngắm nhiều nơi trong thành phố trước cả khi nhận phòng khách sạn.",
+      "vocab": [
+        {
+          "w": "check in",
+          "ipa": "/tʃek ɪn/",
+          "vi": "nhận phòng"
+        },
+        {
+          "w": "hotel",
+          "ipa": "/həʊˈtel/",
+          "vi": "khách sạn"
+        }
+      ]
+    },
+    {
+      "start": 86.68,
+      "end": 89.6,
+      "text": "We stayed in an area of Venice called Arsenale.",
+      "vi": "Chúng mình ở một khu của Venice tên là Arsenale.",
+      "vocab": [
+        {
+          "w": "area",
+          "ipa": "/ˈeəriə/",
+          "vi": "khu vực"
+        }
+      ]
+    },
+    {
+      "start": 90.49,
+      "end": 93.81,
+      "text": "We were on the boat for over an hour before we got to our stop.",
+      "vi": "Chúng mình ở trên thuyền hơn một giờ mới đến điểm dừng.",
+      "vocab": [
+        {
+          "w": "stop",
+          "ipa": "/stɒp/",
+          "vi": "điểm dừng"
+        }
+      ]
+    },
+    {
+      "start": 94.12,
+      "end": 98.25,
+      "text": "We set off at 10:15 and we arrived there at 11:30.",
+      "vi": "Chúng mình khởi hành lúc 10 giờ 15 và đến nơi lúc 11 giờ 30.",
+      "vocab": [
+        {
+          "w": "set off",
+          "ipa": "/set ɒf/",
+          "vi": "khởi hành"
+        }
+      ]
+    },
+    {
+      "start": 99.07,
+      "end": 102.99,
+      "text": "On the way we cruised past most of the outside of the city.",
+      "vi": "Trên đường đi, chúng mình đi ngang qua phần lớn bên ngoài của thành phố.",
+      "vocab": [
+        {
+          "w": "cruise past",
+          "ipa": "/kruːz pɑːst/",
+          "vi": "lướt qua"
+        }
+      ]
+    },
+    {
+      "start": 104.43,
+      "end": 110.51,
+      "text": "The cheapest way of travelling around Venice is of course on foot but after a while you will probably get very tired.",
+      "vi": "Cách rẻ nhất để đi lại ở Venice dĩ nhiên là đi bộ, nhưng sau một lúc bạn sẽ rất mệt.",
+      "vocab": [
+        {
+          "w": "cheapest",
+          "ipa": "/ˈtʃiːpɪst/",
+          "vi": "rẻ nhất"
+        },
+        {
+          "w": "on foot",
+          "ipa": "/ɒn fʊt/",
+          "vi": "đi bộ"
+        }
+      ]
+    },
+    {
+      "start": 110.76,
+      "end": 115.92,
+      "text": "You can buy a three-day ticket to use on the vaporetti which only costs 20 pounds.",
+      "vi": "Bạn có thể mua vé ba ngày để đi vaporetti, chỉ tốn 20 bảng.",
+      "vocab": [
+        {
+          "w": "ticket",
+          "ipa": "/ˈtɪkɪt/",
+          "vi": "vé"
+        },
+        {
+          "w": "cost",
+          "ipa": "/kɒst/",
+          "vi": "có giá"
+        }
+      ]
+    },
+    {
+      "start": 116.24,
+      "end": 122.93,
+      "text": "We also bought a Museum Card for 30 pounds which we could use to go into the museums, art galleries and churches.",
+      "vi": "Chúng mình còn mua thẻ bảo tàng giá 30 bảng, dùng để vào các bảo tàng, phòng tranh và nhà thờ.",
+      "vocab": [
+        {
+          "w": "museum",
+          "ipa": "/mjuːˈziːəm/",
+          "vi": "bảo tàng"
+        },
+        {
+          "w": "art gallery",
+          "ipa": "/ɑːt ˈɡæləri/",
+          "vi": "phòng trưng bày tranh"
+        }
+      ]
+    },
+    {
+      "start": 123.27,
+      "end": 125.09,
+      "text": "That saved us a lot of money.",
+      "vi": "Nhờ vậy chúng mình tiết kiệm được rất nhiều tiền.",
+      "vocab": [
+        {
+          "w": "save money",
+          "ipa": "/seɪv ˈmʌni/",
+          "vi": "tiết kiệm tiền"
+        }
+      ]
+    },
+    {
+      "start": 127.05,
+      "end": 132.91,
+      "text": "Apart from its fantastic buildings and squares, Venice is most famous for its canals.",
+      "vi": "Ngoài các tòa nhà và quảng trường tuyệt đẹp, Venice nổi tiếng nhất với các kênh đào.",
+      "vocab": [
+        {
+          "w": "apart from",
+          "ipa": "/əˈpɑːt frɒm/",
+          "vi": "ngoài ra, bên cạnh"
+        },
+        {
+          "w": "famous for",
+          "ipa": "/ˈfeɪməs fɔː/",
+          "vi": "nổi tiếng vì"
+        }
+      ]
+    },
+    {
+      "start": 133.32,
+      "end": 138.74,
+      "text": "The thing I enjoyed most was walking over the many beautiful bridges and watching the boats beneath us.",
+      "vi": "Điều mình thích nhất là đi bộ qua nhiều cây cầu đẹp và ngắm những chiếc thuyền bên dưới.",
+      "vocab": [
+        {
+          "w": "bridge",
+          "ipa": "/brɪdʒ/",
+          "vi": "cây cầu"
+        },
+        {
+          "w": "beneath",
+          "ipa": "/bɪˈniːθ/",
+          "vi": "bên dưới"
+        }
+      ]
+    },
+    {
+      "start": 139.72,
+      "end": 142.38,
+      "text": "Now I'd like to mention the food in Venice.",
+      "vi": "Giờ mình muốn nói về đồ ăn ở Venice.",
+      "vocab": [
+        {
+          "w": "mention",
+          "ipa": "/ˈmenʃən/",
+          "vi": "nhắc đến"
+        }
+      ]
+    },
+    {
+      "start": 142.71,
+      "end": 145.37,
+      "text": "There are plenty of restaurants all over the city.",
+      "vi": "Có rất nhiều nhà hàng khắp thành phố.",
+      "vocab": [
+        {
+          "w": "plenty of",
+          "ipa": "/ˈplenti əv/",
+          "vi": "nhiều"
+        }
+      ]
+    },
+    {
+      "start": 145.8,
+      "end": 152.35,
+      "text": "As you would expect there are plenty of pizza and pasta restaurants, but the nicest thing to eat in Venice is fish.",
+      "vi": "Như bạn đoán, có rất nhiều nhà hàng pizza và mì Ý, nhưng món ngon nhất ở Venice là cá.",
+      "vocab": [
+        {
+          "w": "expect",
+          "ipa": "/ɪkˈspekt/",
+          "vi": "mong đợi, đoán"
+        },
+        {
+          "w": "fish",
+          "ipa": "/fɪʃ/",
+          "vi": "cá"
+        }
+      ]
+    },
+    {
+      "start": 153.05,
+      "end": 156.72,
+      "text": "On the last day we sat and drank fresh juice on the Grand Canal.",
+      "vi": "Vào ngày cuối cùng, chúng mình ngồi uống nước ép tươi bên Đại Kênh.",
+      "vocab": [
+        {
+          "w": "fresh juice",
+          "ipa": "/freʃ dʒuːs/",
+          "vi": "nước ép tươi"
+        }
+      ]
+    },
+    {
+      "start": 157.3,
+      "end": 161.54,
+      "text": "I took many photos for my friends and bought lots of Italian sweets.",
+      "vi": "Mình chụp rất nhiều ảnh cho bạn bè và mua nhiều kẹo Ý.",
+      "vocab": [
+        {
+          "w": "sweets",
+          "ipa": "/swiːts/",
+          "vi": "kẹo"
+        }
+      ]
+    },
+    {
+      "start": 161.83,
+      "end": 164.56,
+      "text": "My parents bought some toy boats for our cousins.",
+      "vi": "Bố mẹ mình mua vài chiếc thuyền đồ chơi cho các anh chị em họ.",
+      "vocab": [
+        {
+          "w": "cousin",
+          "ipa": "/ˈkʌzən/",
+          "vi": "anh chị em họ"
+        },
+        {
+          "w": "toy",
+          "ipa": "/tɔɪ/",
+          "vi": "đồ chơi"
+        }
+      ]
+    },
+    {
+      "start": 164.82,
+      "end": 166.9,
+      "text": "It was the perfect city holiday.",
+      "vi": "Đó là một kỳ nghỉ thành phố hoàn hảo.",
+      "vocab": [
+        {
+          "w": "perfect",
+          "ipa": "/ˈpɜːfɪkt/",
+          "vi": "hoàn hảo"
+        }
+      ]
+    }
+  ]
+}
