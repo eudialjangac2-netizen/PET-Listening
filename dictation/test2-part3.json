@@ -2,14 +2,14 @@
   "id": "test2-part3",
   "segments": [
     {
-      "start": 41.0,
-      "end": 45.66,
+      "start": 50.33,
+      "end": 51.9,
       "text": "Good morning everyone.",
       "vi": "Chào buổi sáng mọi người."
     },
     {
-      "start": 50.78,
-      "end": 56.5,
+      "start": 51.89,
+      "end": 56.65,
       "text": "I want to tell you about the school trip to the castle next week.",
       "vi": "Thầy muốn kể cho các em nghe về chuyến đi thực tế đến lâu đài vào tuần tới.",
       "vocab": [
@@ -26,8 +26,8 @@
       ]
     },
     {
-      "start": 56.92,
-      "end": 64.15,
+      "start": 56.65,
+      "end": 64.2,
       "text": "The coach will be leaving the school at 9.10 so you all need to be there at 8.40 and no later.",
       "vi": "Xe khách sẽ rời trường lúc 9 giờ 10, nên tất cả các em cần có mặt lúc 8 giờ 40, không được muộn hơn.",
       "vocab": [
@@ -44,8 +44,8 @@
       ]
     },
     {
-      "start": 64.61,
-      "end": 67.48,
+      "start": 65.73,
+      "end": 67.83,
       "text": "If anyone is late we will not wait for you.",
       "vi": "Nếu ai đến muộn, chúng ta sẽ không đợi.",
       "vocab": [
@@ -57,8 +57,8 @@
       ]
     },
     {
-      "start": 68.29,
-      "end": 79.4,
+      "start": 67.83,
+      "end": 79.61,
       "text": "We will be doing all sorts of activities during the day but don't forget that you will be doing a project on the castle so you need to bring a book, I mean a notebook with you.",
       "vi": "Chúng ta sẽ làm đủ loại hoạt động trong ngày, nhưng đừng quên các em sẽ làm một dự án về lâu đài, nên cần mang theo một quyển sách, à thầy muốn nói là một quyển vở.",
       "vocab": [
@@ -75,8 +75,8 @@
       ]
     },
     {
-      "start": 80.24,
-      "end": 85.38,
+      "start": 79.61,
+      "end": 85.55,
       "text": "Don't worry about bringing a camera as on the last trip two people lost their cameras.",
       "vi": "Đừng lo chuyện mang máy ảnh, vì chuyến đi trước có hai bạn làm mất máy ảnh.",
       "vocab": [
@@ -93,8 +93,8 @@
       ]
     },
     {
-      "start": 86.01,
-      "end": 89.55,
+      "start": 85.55,
+      "end": 89.59,
       "text": "You can always use your phones if you want to take pictures.",
       "vi": "Các em luôn có thể dùng điện thoại nếu muốn chụp ảnh.",
       "vocab": [
@@ -106,8 +106,8 @@
       ]
     },
     {
-      "start": 90.21,
-      "end": 93.41,
+      "start": 89.59,
+      "end": 93.62,
       "text": "We should arrive at the castle by 9.45.",
       "vi": "Chúng ta sẽ đến lâu đài vào khoảng 9 giờ 45.",
       "vocab": [
@@ -119,8 +119,8 @@
       ]
     },
     {
-      "start": 93.84,
-      "end": 106.41,
+      "start": 93.46,
+      "end": 106.63,
       "text": "We won't be going on a guided tour because I know how bored you all get, so, instead, we will go to the gardens where we will have a special painting class; the gardens are very beautiful.",
       "vi": "Chúng ta sẽ không đi tham quan có hướng dẫn viên vì thầy biết các em chán thế nào, thay vào đó chúng ta sẽ đến khu vườn để học một lớp vẽ đặc biệt; khu vườn rất đẹp.",
       "vocab": [
@@ -142,7 +142,7 @@
       ]
     },
     {
-      "start": 107.16,
+      "start": 106.8,
       "end": 111.25,
       "text": "All your paintings will be exhibited in the school hall next week.",
       "vi": "Tất cả tranh của các em sẽ được trưng bày trong hội trường của trường vào tuần sau.",
@@ -160,7 +160,7 @@
       ]
     },
     {
-      "start": 112.09,
+      "start": 111.35,
       "end": 118.34,
       "text": "After lunch you can have a look around the castle for an hour which will be followed by a special treat.",
       "vi": "Sau bữa trưa các em có thể đi xem quanh lâu đài trong một giờ, sau đó là một điều bất ngờ thú vị.",
@@ -265,7 +265,7 @@
     },
     {
       "start": 157.51,
-      "end": 161.85,
+      "end": 163.25,
       "text": "I'll spell that for you, that's A-R-U-N-D-E-L.",
       "vi": "Thầy sẽ đánh vần cho các em, đó là A-R-U-N-D-E-L.",
       "vocab": [
@@ -277,8 +277,8 @@
       ]
     },
     {
-      "start": 161.87,
-      "end": 166.2,
+      "start": 163.25,
+      "end": 166.71,
       "text": "OK, you can go to your lessons now.",
       "vi": "Được rồi, các em có thể về lớp học bây giờ.",
       "vocab": [
