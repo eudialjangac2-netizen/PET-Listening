@@ -1,0 +1,304 @@
+{
+  "id": "test4-part3",
+  "segments": [
+    {
+      "start": 40.8,
+      "end": 47.39,
+      "text": "Hi everyone.",
+      "vi": "Chào mọi người."
+    },
+    {
+      "start": 52.34,
+      "end": 56.63,
+      "text": "Today I will tell you about my typical day filming.",
+      "vi": "Hôm nay tôi sẽ kể cho các bạn nghe về một ngày quay phim điển hình của tôi.",
+      "vocab": [
+        {
+          "w": "typical",
+          "ipa": "/ˈtɪpɪkəl/",
+          "vi": "điển hình"
+        },
+        {
+          "w": "filming",
+          "ipa": "/ˈfɪlmɪŋ/",
+          "vi": "việc quay phim"
+        }
+      ]
+    },
+    {
+      "start": 56.78,
+      "end": 60.87,
+      "text": "It sounds like a great job, but it really is very tiring.",
+      "vi": "Nghe có vẻ là một công việc tuyệt vời, nhưng thực sự rất mệt.",
+      "vocab": [
+        {
+          "w": "tiring",
+          "ipa": "/ˈtaɪərɪŋ/",
+          "vi": "mệt mỏi"
+        }
+      ]
+    },
+    {
+      "start": 60.91,
+      "end": 67.73,
+      "text": "Every day I get up at four in the morning and I have to be ready by four thirty to get in the car to the studio.",
+      "vi": "Mỗi ngày tôi dậy lúc bốn giờ sáng và phải sẵn sàng lúc bốn giờ rưỡi để lên xe đến trường quay.",
+      "vocab": [
+        {
+          "w": "studio",
+          "ipa": "/ˈstjuːdiəʊ/",
+          "vi": "trường quay"
+        },
+        {
+          "w": "get up",
+          "ipa": "/ɡet ʌp/",
+          "vi": "thức dậy"
+        }
+      ]
+    },
+    {
+      "start": 67.86,
+      "end": 76.59,
+      "text": "In the winter it's still dark and as the studio is only half an hour away, I'm there at five and I don't get a chance to have a quick sleep.",
+      "vi": "Vào mùa đông trời vẫn còn tối, và vì trường quay chỉ cách nửa giờ nên tôi đến đó lúc năm giờ và không có cơ hội chợp mắt một chút.",
+      "vocab": [
+        {
+          "w": "quick sleep",
+          "ipa": "/kwɪk sliːp/",
+          "vi": "giấc ngủ ngắn"
+        },
+        {
+          "w": "get a chance",
+          "ipa": "/ɡet ə tʃɑːns/",
+          "vi": "có cơ hội"
+        }
+      ]
+    },
+    {
+      "start": 77.27,
+      "end": 84.35,
+      "text": "As soon as I get to the studio, I go to the hairdresser who brushes my hair into the hairstyle of the character I am playing.",
+      "vi": "Ngay khi đến trường quay, tôi đến chỗ thợ làm tóc, người chải tóc tôi thành kiểu tóc của nhân vật tôi đang đóng.",
+      "vocab": [
+        {
+          "w": "hairdresser",
+          "ipa": "/ˈheədresə/",
+          "vi": "thợ làm tóc"
+        },
+        {
+          "w": "hairstyle",
+          "ipa": "/ˈheəstaɪl/",
+          "vi": "kiểu tóc"
+        },
+        {
+          "w": "character",
+          "ipa": "/ˈkærəktə/",
+          "vi": "nhân vật"
+        }
+      ]
+    },
+    {
+      "start": 84.39,
+      "end": 86.83,
+      "text": "This usually takes about half an hour.",
+      "vi": "Việc này thường mất khoảng nửa giờ."
+    },
+    {
+      "start": 86.96,
+      "end": 94.93,
+      "text": "When she finishes doing my hair, I don't have to move from the chair because the make-up lady comes to me and prepares me for filming.",
+      "vi": "Khi cô ấy làm tóc xong, tôi không phải rời khỏi ghế vì cô thợ trang điểm đến chỗ tôi và chuẩn bị cho tôi để quay phim.",
+      "vocab": [
+        {
+          "w": "make-up",
+          "ipa": "/ˈmeɪk ʌp/",
+          "vi": "trang điểm"
+        },
+        {
+          "w": "prepare",
+          "ipa": "/prɪˈpeə/",
+          "vi": "chuẩn bị"
+        }
+      ]
+    },
+    {
+      "start": 95.52,
+      "end": 100.32,
+      "text": "At the moment I am playing a police officer, so I don't need a lot of make-up.",
+      "vi": "Hiện tại tôi đang đóng một viên cảnh sát nên không cần trang điểm nhiều.",
+      "vocab": [
+        {
+          "w": "police officer",
+          "ipa": "/pəˈliːs ˈɒfɪsə/",
+          "vi": "cảnh sát"
+        }
+      ]
+    },
+    {
+      "start": 100.43,
+      "end": 107.98,
+      "text": "In my last film I played the part of a big monster and I needed a lot of make-up which took five hours to do.",
+      "vi": "Trong bộ phim trước, tôi đóng một con quái vật lớn và cần trang điểm rất nhiều, mất đến năm giờ.",
+      "vocab": [
+        {
+          "w": "monster",
+          "ipa": "/ˈmɒnstə/",
+          "vi": "quái vật"
+        },
+        {
+          "w": "part",
+          "ipa": "/pɑːt/",
+          "vi": "vai diễn"
+        }
+      ]
+    },
+    {
+      "start": 108.22,
+      "end": 111.9,
+      "text": "It wasn't comfortable sitting in the same chair for such a long time.",
+      "vi": "Ngồi trên cùng một chiếc ghế lâu như vậy không hề thoải mái.",
+      "vocab": [
+        {
+          "w": "comfortable",
+          "ipa": "/ˈkʌmftəbəl/",
+          "vi": "thoải mái"
+        }
+      ]
+    },
+    {
+      "start": 112.6,
+      "end": 115.67,
+      "text": "After make-up I am given my costume to put on.",
+      "vi": "Sau khi trang điểm, tôi được đưa trang phục để mặc.",
+      "vocab": [
+        {
+          "w": "costume",
+          "ipa": "/ˈkɒstjuːm/",
+          "vi": "trang phục biểu diễn"
+        },
+        {
+          "w": "put on",
+          "ipa": "/pʊt ɒn/",
+          "vi": "mặc vào"
+        }
+      ]
+    },
+    {
+      "start": 115.84,
+      "end": 120.05,
+      "text": "At this point I am now ready to act but it is never like that.",
+      "vi": "Lúc này tôi đã sẵn sàng diễn, nhưng lúc nào cũng không như vậy.",
+      "vocab": [
+        {
+          "w": "ready",
+          "ipa": "/ˈredi/",
+          "vi": "sẵn sàng"
+        }
+      ]
+    },
+    {
+      "start": 120.84,
+      "end": 125.77,
+      "text": "The film director is either late or the engineers haven't finished with the scenery or lights.",
+      "vi": "Đạo diễn thì đến muộn, hoặc các kỹ thuật viên chưa làm xong phông cảnh hay đèn.",
+      "vocab": [
+        {
+          "w": "director",
+          "ipa": "/dɪˈrektə/",
+          "vi": "đạo diễn"
+        },
+        {
+          "w": "engineer",
+          "ipa": "/ˌendʒɪˈnɪə/",
+          "vi": "kỹ thuật viên, kỹ sư"
+        },
+        {
+          "w": "scenery",
+          "ipa": "/ˈsiːnəri/",
+          "vi": "phông cảnh"
+        }
+      ]
+    },
+    {
+      "start": 125.73,
+      "end": 127.94,
+      "text": "We don't usually start on time.",
+      "vi": "Chúng tôi thường không bắt đầu đúng giờ.",
+      "vocab": [
+        {
+          "w": "on time",
+          "ipa": "/ɒn taɪm/",
+          "vi": "đúng giờ"
+        }
+      ]
+    },
+    {
+      "start": 128.72,
+      "end": 133.61,
+      "text": "When they are ready, I go into the studio and we act out the different scenes.",
+      "vi": "Khi họ sẵn sàng, tôi vào trường quay và chúng tôi diễn các cảnh khác nhau.",
+      "vocab": [
+        {
+          "w": "act out",
+          "ipa": "/ækt aʊt/",
+          "vi": "diễn lại"
+        },
+        {
+          "w": "scene",
+          "ipa": "/siːn/",
+          "vi": "cảnh quay"
+        }
+      ]
+    },
+    {
+      "start": 134.3,
+      "end": 141.35,
+      "text": "This takes all day until about five p.m. when they remove my make-up and I get changed back into my normal clothes.",
+      "vi": "Việc này kéo dài cả ngày đến khoảng năm giờ chiều, khi họ tẩy trang cho tôi và tôi thay lại quần áo bình thường.",
+      "vocab": [
+        {
+          "w": "remove",
+          "ipa": "/rɪˈmuːv/",
+          "vi": "gỡ bỏ, tẩy"
+        },
+        {
+          "w": "get changed",
+          "ipa": "/ɡet tʃeɪndʒd/",
+          "vi": "thay quần áo"
+        }
+      ]
+    },
+    {
+      "start": 141.6,
+      "end": 146.82,
+      "text": "A car then takes me home where I have dinner and go to bed usually at about ten p.m.",
+      "vi": "Sau đó một chiếc xe đưa tôi về nhà, nơi tôi ăn tối và đi ngủ, thường vào khoảng mười giờ tối.",
+      "vocab": [
+        {
+          "w": "dinner",
+          "ipa": "/ˈdɪnə/",
+          "vi": "bữa tối"
+        }
+      ]
+    },
+    {
+      "start": 146.89,
+      "end": 151.23,
+      "text": "Then the same happens the next day and every day during filming.",
+      "vi": "Rồi ngày hôm sau và mọi ngày trong thời gian quay phim đều lặp lại như vậy.",
+      "vocab": [
+        {
+          "w": "during",
+          "ipa": "/ˈdjʊərɪŋ/",
+          "vi": "trong suốt"
+        }
+      ]
+    },
+    {
+      "start": 151.4,
+      "end": 153.2,
+      "text": "And that's my typical day.",
+      "vi": "Và đó là một ngày điển hình của tôi."
+    }
+  ]
+}
