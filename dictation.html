@@ -314,7 +314,7 @@ const SPEEDS = [1, 0.75, 0.5];
 const BARS = 44;
 let exercise=null, dict=null, segs=[], st=[];
 let currentUser=null, cur=0, mode='EASY', attempt=1, tabSwitchCount=0, sessionStart=null, finished=false;
-let speedIdx=0, loopOn=false, playingIdx=-1, rafId=null, loopLeft=0, loopTimer=null;
+let speedIdx=0, loopOn=false, loopInf=false, playingIdx=-1, rafId=null, loopLeft=0, loopTimer=null;
 const audio=document.getElementById('dict-audio');
 const toastEl=document.getElementById('toast');
 const $=id=>document.getElementById(id);
@@ -433,7 +433,7 @@ function starsOf(r){ return r>=0.9?3:r>=0.7?2:r>=0.4?1:0; }
 function clearLoop(){ if(loopTimer){ clearTimeout(loopTimer); loopTimer=null; } }
 function stopPlay(){ clearLoop(); if(rafId) cancelAnimationFrame(rafId); rafId=null; audio.pause(); playingIdx=-1; paintPlayer(); }
 function playSeg(i,fromLoop){
-  if(!fromLoop){ if(playingIdx===i){ stopPlay(); return; } loopLeft=loopOn?2:1; }
+  if(!fromLoop){ if(playingIdx===i){ stopPlay(); return; } loopLeft=loopInf?Infinity:(loopOn?2:1); }
   stopPlay(); const s=segs[i]; playingIdx=i; if(!fromLoop && st[i]) st[i].plays++;
   audio.playbackRate=SPEEDS[speedIdx]; audio.currentTime=Math.max(0,s.start);
   const p=audio.play(); if(p&&p.catch) p.catch(()=>{ showToast('Không phát được audio, vui lòng thử lại.'); stopPlay(); });
@@ -442,7 +442,7 @@ function playSeg(i,fromLoop){
     if(playingIdx!==i) return;
     if(audio.currentTime>=s.end||audio.ended){
       audio.pause(); rafId=null; loopLeft--;
-      if(loopLeft>0){ playingIdx=-1; paintPlayer(); loopTimer=setTimeout(()=>playSeg(i,true),700); }
+      if(loopLeft>0){ playingIdx=-1; paintPlayer(); loopTimer=setTimeout(()=>playSeg(i,true),loopInf?1000:700); }
       else { playingIdx=-1; paintPlayer(); setProgress(1); }
       return;
     }
@@ -461,9 +461,11 @@ function paintPlayer(){
   const w=$('wave'); if(w) w.classList.toggle('live',playingIdx===cur);
   const sp=$('btn-speed'); if(sp) sp.textContent=SPEEDS[speedIdx]+'×';
   const lp=$('btn-loop'); if(lp) lp.classList.toggle('on',loopOn);
+  const li=$('btn-inf'); if(li) li.classList.toggle('on',loopInf);
 }
 function cycleSpeed(){ speedIdx=(speedIdx+1)%SPEEDS.length; audio.playbackRate=SPEEDS[speedIdx]; paintPlayer(); }
-function toggleLoop(){ loopOn=!loopOn; paintPlayer(); showToast(loopOn?'🔁 Mỗi lần nghe sẽ phát 2 lượt':'Đã tắt phát lặp'); }
+function toggleInf(){ loopInf=!loopInf; if(loopInf) loopOn=false; paintPlayer(); showToast(loopInf?'♾️ Câu này sẽ phát lặp liên tục cho đến khi em chuyển sang câu khác (hoặc bấm ⏸)':'Đã tắt phát lặp liên tục'); if(loopInf && playingIdx!==cur) playSeg(cur); }
+function toggleLoop(){ loopOn=!loopOn; if(loopOn) loopInf=false; paintPlayer(); showToast(loopOn?'🔁 Mỗi lần nghe sẽ phát 2 lượt':'Đã tắt phát lặp'); }
 function replay(){ stopPlay(); playSeg(cur); }
 function waveHtml(i){
   let h=''; for(let k=0;k<BARS;k++){ const e=Math.abs(Math.sin(k*0.45+(hash(exercise.id+i)%7))); const v=22+Math.round(70*(0.35+0.65*rnd(hash(exercise.id+'w'+i+'_'+k)))*(0.45+0.55*e)); h+=`<span style="height:${v}%"></span>`; }
@@ -543,6 +545,7 @@ function renderStage(){
       <button class="circle" onclick="replay()" title="Nghe lại từ đầu (Alt+R)">↺</button>
       <button class="circle" id="btn-speed" onclick="cycleSpeed()" title="Tốc độ">${SPEEDS[speedIdx]}×</button>
       <button class="circle ${loopOn?'on':''}" id="btn-loop" onclick="toggleLoop()" title="Phát lặp 2 lượt">⟲2</button>
+      <button class="circle ${loopInf?'on':''}" id="btn-inf" onclick="toggleInf()" title="Phát lặp liên tục cho đến khi chuyển câu">♾️</button>
     </div>
     <div class="answer-box" id="answer-box">${answer}</div>
     <div class="actions-row">
