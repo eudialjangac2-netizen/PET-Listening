@@ -1,0 +1,270 @@
+{
+  "id": "test9-part3",
+  "segments": [
+    {
+      "start": 10.7,
+      "end": 11.82,
+      "text": "Hello everyone.",
+      "vi": "Xin chào mọi người."
+    },
+    {
+      "start": 12.21,
+      "end": 17.66,
+      "text": "I'm going to give you some information about our weekend hike before we leave tomorrow morning.",
+      "vi": "Tôi sẽ đưa cho các bạn một số thông tin về chuyến đi bộ đường dài cuối tuần của chúng ta trước khi chúng ta khởi hành vào sáng mai.",
+      "vocab": [
+        {
+          "w": "hike",
+          "ipa": "/haɪk/",
+          "vi": "chuyến đi bộ đường dài"
+        },
+        {
+          "w": "leave",
+          "ipa": "/liːv/",
+          "vi": "rời đi, khởi hành"
+        }
+      ]
+    },
+    {
+      "start": 18.0,
+      "end": 21.88,
+      "text": "Please make notes, as there are many things you must remember.",
+      "vi": "Hãy ghi chú lại, vì có nhiều điều các bạn phải nhớ.",
+      "vocab": [
+        {
+          "w": "make notes",
+          "ipa": "/meɪk nəʊts/",
+          "vi": "ghi chú"
+        }
+      ]
+    },
+    {
+      "start": 22.45,
+      "end": 27.38,
+      "text": "Our coach will be in front of the school's main entrance at 6:30 a.m.",
+      "vi": "Xe khách của chúng ta sẽ đợi ở trước cổng chính của trường lúc 6 giờ 30 sáng.",
+      "vocab": [
+        {
+          "w": "main entrance",
+          "ipa": "/meɪn ˈentrəns/",
+          "vi": "cổng chính"
+        }
+      ]
+    },
+    {
+      "start": 27.86,
+      "end": 32.7,
+      "text": "I know it's really early, but do not be late, as the journey's quite long.",
+      "vi": "Tôi biết là rất sớm, nhưng đừng đến muộn nhé, vì hành trình khá dài.",
+      "vocab": [
+        {
+          "w": "journey",
+          "ipa": "/ˈdʒɜːni/",
+          "vi": "hành trình"
+        }
+      ]
+    },
+    {
+      "start": 33.36,
+      "end": 36.24,
+      "text": "We're going to set out at a quarter to seven.",
+      "vi": "Chúng ta sẽ xuất phát lúc sáu giờ bốn mươi lăm.",
+      "vocab": [
+        {
+          "w": "set out",
+          "ipa": "/set aʊt/",
+          "vi": "lên đường"
+        },
+        {
+          "w": "a quarter to",
+          "ipa": "/ə ˈkwɔːtə tuː/",
+          "vi": "kém 15 phút (…giờ)"
+        }
+      ]
+    },
+    {
+      "start": 36.46,
+      "end": 43.83,
+      "text": "You mustn't bring more than one backpack, because there isn't enough room on the coach, and you don't need too much luggage anyway.",
+      "vi": "Các bạn không được mang quá một ba lô, vì trên xe không đủ chỗ, và dù sao các bạn cũng không cần quá nhiều hành lý.",
+      "vocab": [
+        {
+          "w": "backpack",
+          "ipa": "/ˈbækpæk/",
+          "vi": "ba lô"
+        },
+        {
+          "w": "luggage",
+          "ipa": "/ˈlʌɡɪdʒ/",
+          "vi": "hành lý"
+        }
+      ]
+    },
+    {
+      "start": 44.68,
+      "end": 51.28,
+      "text": "We will provide for tents and meals for everybody, but don't forget to bring your own sleeping bags.",
+      "vi": "Chúng tôi sẽ lo lều và bữa ăn cho mọi người, nhưng đừng quên mang túi ngủ của riêng mình.",
+      "vocab": [
+        {
+          "w": "provide for",
+          "ipa": "/prəˈvaɪd fɔː/",
+          "vi": "cung cấp cho"
+        },
+        {
+          "w": "sleeping bag",
+          "ipa": "/ˈsliːpɪŋ bæɡ/",
+          "vi": "túi ngủ"
+        }
+      ]
+    },
+    {
+      "start": 52.22,
+      "end": 58.27,
+      "text": "The weather forecast says it will be chilly until tomorrow night, so you need to pack warm clothes.",
+      "vi": "Dự báo thời tiết nói trời sẽ se lạnh đến tối mai, nên các bạn cần mang quần áo ấm.",
+      "vocab": [
+        {
+          "w": "weather forecast",
+          "ipa": "/ˈweðə ˈfɔːkɑːst/",
+          "vi": "dự báo thời tiết"
+        },
+        {
+          "w": "chilly",
+          "ipa": "/ˈtʃɪli/",
+          "vi": "se lạnh"
+        }
+      ]
+    },
+    {
+      "start": 58.43,
+      "end": 66.28,
+      "text": "However, it will be sunny on Sunday, so bring your swimming things, as you might need them when we get to the lake around midday.",
+      "vi": "Tuy nhiên, Chủ nhật trời sẽ nắng, nên hãy mang đồ bơi vì có thể các bạn cần khi chúng ta đến hồ vào khoảng giữa trưa.",
+      "vocab": [
+        {
+          "w": "swimming things",
+          "ipa": "/ˈswɪmɪŋ θɪŋz/",
+          "vi": "đồ bơi"
+        },
+        {
+          "w": "midday",
+          "ipa": "/ˌmɪdˈdeɪ/",
+          "vi": "giữa trưa"
+        }
+      ]
+    },
+    {
+      "start": 67.66,
+      "end": 74.67,
+      "text": "Please remember that we will spend most of our weekend hiking in the countryside, so you don't need to bring too much money.",
+      "vi": "Hãy nhớ rằng chúng ta sẽ dành phần lớn cuối tuần để đi bộ ở vùng nông thôn, nên các bạn không cần mang quá nhiều tiền.",
+      "vocab": [
+        {
+          "w": "countryside",
+          "ipa": "/ˈkʌntrisaɪd/",
+          "vi": "vùng nông thôn"
+        }
+      ]
+    },
+    {
+      "start": 75.2,
+      "end": 81.46,
+      "text": "Ten pounds will be enough for you to buy snacks and drinks when we stop in the little villages during our tour.",
+      "vi": "Mười bảng là đủ để các bạn mua đồ ăn vặt và nước uống khi chúng ta dừng ở những ngôi làng nhỏ trong chuyến đi.",
+      "vocab": [
+        {
+          "w": "snack",
+          "ipa": "/snæk/",
+          "vi": "đồ ăn vặt"
+        },
+        {
+          "w": "village",
+          "ipa": "/ˈvɪlɪdʒ/",
+          "vi": "ngôi làng"
+        }
+      ]
+    },
+    {
+      "start": 81.92,
+      "end": 87.39,
+      "text": "Anyway, if you want, you can bring some extra money for Sunday afternoon.",
+      "vi": "Dù sao, nếu muốn, các bạn có thể mang thêm ít tiền cho chiều Chủ nhật.",
+      "vocab": [
+        {
+          "w": "extra",
+          "ipa": "/ˈekstrə/",
+          "vi": "thêm"
+        }
+      ]
+    },
+    {
+      "start": 87.79,
+      "end": 97.2,
+      "text": "Those who feel like shopping for souvenirs can take a bus to the nearest town, which is called Leavenworth, and is fourteen kilometers from the campsite.",
+      "vi": "Ai thích mua quà lưu niệm có thể đi xe buýt đến thị trấn gần nhất, tên là Leavenworth, cách khu cắm trại mười bốn ki-lô-mét.",
+      "vocab": [
+        {
+          "w": "souvenir",
+          "ipa": "/ˌsuːvəˈnɪə/",
+          "vi": "quà lưu niệm"
+        },
+        {
+          "w": "campsite",
+          "ipa": "/ˈkæmpsaɪt/",
+          "vi": "khu cắm trại"
+        }
+      ]
+    },
+    {
+      "start": 98.33,
+      "end": 103.98,
+      "text": "You can take the bus in front of the new stand behind the campsite and get there in half an hour.",
+      "vi": "Các bạn có thể đi xe buýt ở phía trước quầy mới sau khu cắm trại và đến đó trong nửa giờ."
+    },
+    {
+      "start": 104.6,
+      "end": 110.44,
+      "text": "If you decide to go to Leavenworth, remember you'll have to be back to the campsite by 5:30.",
+      "vi": "Nếu quyết định đi Leavenworth, hãy nhớ phải quay lại khu cắm trại trước 5 giờ 30.",
+      "vocab": [
+        {
+          "w": "decide",
+          "ipa": "/dɪˈsaɪd/",
+          "vi": "quyết định"
+        }
+      ]
+    },
+    {
+      "start": 111.07,
+      "end": 113.6,
+      "text": "You mustn't forget your mobile phones.",
+      "vi": "Các bạn đừng quên điện thoại di động.",
+      "vocab": [
+        {
+          "w": "mobile phone",
+          "ipa": "/ˈməʊbaɪl fəʊn/",
+          "vi": "điện thoại di động"
+        }
+      ]
+    },
+    {
+      "start": 113.9,
+      "end": 122.0,
+      "text": "If you have any problems, you can text or ring me on 096775523.",
+      "vi": "Nếu có vấn đề gì, các bạn có thể nhắn tin hoặc gọi cho tôi theo số 096775523.",
+      "vocab": [
+        {
+          "w": "text",
+          "ipa": "/tekst/",
+          "vi": "nhắn tin"
+        },
+        {
+          "w": "ring",
+          "ipa": "/rɪŋ/",
+          "vi": "gọi điện"
+        }
+      ]
+    }
+  ]
+}
