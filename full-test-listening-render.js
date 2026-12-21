@@ -85,7 +85,7 @@ function ftRenderMcqCommon(data, startIndex, mode) {
     // Ảnh render tag <img> trơn, KHÔNG gắn inline onerror ở đây — engine sẽ
     // tự gắn addEventListener('error', ...) an toàn sau khi chèn vào DOM
     // (tránh lỗi "no parent node" khi ảnh lỗi ngay lúc đang parse innerHTML).
-    questionContentHtml = (data.images || [])
+    questionContentHtml = [].concat(data.images || [])
       .map(src => `<img src="${src}" alt="Đề thi" data-fallback-src="${src}">`)
       .join("");
   }
