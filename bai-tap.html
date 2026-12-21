@@ -250,11 +250,10 @@
       <p style="color: var(--muted); margin-top:0;" id="login-ex-part">Cá Voi Bay 🐋 · Luyện nghe cùng thầy cô</p>
     </div>
 
-    <form class="login-form" id="form-login" onsubmit="return doLogin(event)">
-      <label>Họ và tên</label>
-      <input type="text" id="login-name" placeholder="VD: Nguyễn Văn A" required autocomplete="off">
-      <label>Mã lớp</label>
-      <input type="text" id="login-code" placeholder="Nhập mã lớp" required autocomplete="off">
+    <form class="login-form" id="form-login" onsubmit="doLogin(event); return false;">
+      <label>Mã học sinh</label>
+      <input type="text" id="login-code" placeholder="VD: C260000AB" required autocomplete="off" oninput="toggleTeacherPass()">
+      <input type="password" id="login-pass" placeholder="Mật khẩu giáo viên" autocomplete="off" style="display:none">
       <div class="login-error" id="login-error"></div>
       <button type="submit" class="action-btn btn-login">🐋 Bắt đầu luyện tập</button>
     </form>
@@ -344,6 +343,7 @@
 
 <!-- Cấu hình chung (mã đăng nhập, webhook) -->
 <script src="config.js"></script>
+<script src="hs-login.js"></script>
 
 <script>
 /* ============================================================
@@ -489,20 +489,29 @@ document.addEventListener('DOMContentLoaded', function() {
 /* ============================================================
    ĐĂNG NHẬP
    ============================================================ */
-function doLogin(e) {
-  e.preventDefault();
-  const name = document.getElementById('login-name').value.trim();
-  const code = document.getElementById('login-code').value.trim();
-  const errEl = document.getElementById('login-error');
-  if (!name) { errEl.textContent = "Vui lòng nhập họ và tên."; return false; }
+function toggleTeacherPass() {
+  const isGV = document.getElementById('login-code').value.trim().toUpperCase() === TEACHER_NAME_KEY;
+  document.getElementById('login-pass').style.display = isGV ? '' : 'none';
+}
 
-  if (name === TEACHER_NAME_KEY && code === TEACHER_CODE_KEY) {
-    currentUser = { type: 'teacher', name: name };
-  } else if (code === STUDENT_CLASS_CODE) {
-    currentUser = { type: 'student', name: name };
+let loggingIn = false;
+async function doLogin(e) {
+  e.preventDefault();
+  if (loggingIn) return false;
+  const code = normalizeStudentCode(document.getElementById('login-code').value);
+  const errEl = document.getElementById('login-error');
+  if (code === TEACHER_NAME_KEY) {
+    if (document.getElementById('login-pass').value.trim() !== TEACHER_CODE_KEY) { errEl.textContent = "❌ Mật khẩu giáo viên không đúng."; return false; }
+    currentUser = { type: 'teacher', name: code };
   } else {
-    errEl.textContent = "❌ Mã lớp không đúng, vui lòng kiểm tra lại.";
-    return false;
+    loggingIn = true;
+    errEl.textContent = "⏳ Đang kiểm tra mã...";
+    let name = "";
+    try { name = await lookupStudentName(code); }
+    catch (err) { errEl.textContent = HS_NO_CONNECT; return false; }
+    finally { loggingIn = false; }
+    if (!name) { errEl.textContent = HS_NOT_FOUND; return false; }
+    currentUser = { type: 'student', name: name, code: code };
   }
   errEl.textContent = "";
   finishLogin();
@@ -528,8 +537,9 @@ function logout() {
   document.getElementById('view-login').classList.add('active');
   document.getElementById('btn-logout').style.display = 'none';
   document.getElementById('btn-show-script').style.display = 'none';
-  document.getElementById('login-name').value = '';
-  document.getElementById('login-code').value = '';
+    document.getElementById('login-code').value = '';
+  document.getElementById('login-pass').value = '';
+  toggleTeacherPass();
   mainContainer.classList.remove('wide-container');
 }
 
