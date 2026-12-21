@@ -1,0 +1,68 @@
+{
+  "id": "test7-part3",
+  "part": "Part 3",
+  "title": "Simply for PET - Test 7 - Part 3 (Gap Fill)",
+  "type": "gapfill",
+  "instruction": "Nghe và điền một hoặc hai từ, một số, một ngày hoặc một giờ vào mỗi chỗ trống.",
+  "audio": "audio/test7-part3.mp3",
+  "noteTitle": "Chiswick House and Gardens Review",
+  "fullScript": [
+    "<b>Questions 14-19.</b><br>Boy: Well, London has many surprises waiting to be discovered. So imagine my surprise when <span class='highlight'>I discovered the amazing Chiswick Park in West London</span>, hidden amongst the houses, right next to the main station. In fact, just where you would not expect to find a beautiful park, with a restaurant and an example of amazing architecture!<br><br>Chiswick House was built in 1729. It was designed by its owner Lord Burlington. The interior of the building is important, not only because of its beauty but because there are important paintings and <span class='highlight'>furniture</span> in it.<br><br>You can join group tours of Chiswick House which take place every weekend. They last an hour and <span class='highlight'>cost eighteen pounds per person</span>. There are also family tickets that cost 38 pounds. I went on one of these tours, and I can tell you, it was well worth every penny!<br><br>Now if being outside is more your thing, Chiswick Park, the huge garden which the house was built in, will inspire you. You can go on the garden tour with a guide. You will see the greenhouses filled with flowers and beautiful gardens full of whatever flowers are in season. There is also a flower shop where you can buy <span class='highlight'>plants</span> and souvenirs.<br><br>The garden tour is 6 pounds per person or <span class='highlight'>50 for a group of ten</span>. It takes an hour and a half, after which you will be ready for a meal or a coffee at the restaurant. There is a wide selection of cakes and snacks from as little as £2.00 for coffee and a piece of cake.<br><br>Oh, and if you're in London from the <span class='highlight'>7th of June</span>, there is a music week. You can sit on the grass and listen to music from six in the afternoon to ten, every evening. The music week ends on the 13th of June with an amazing teenagers' song competition."
+  ],
+  "questions": [
+    {
+      "num": 14,
+      "label": "Chiswick Park is in: (14) ___.",
+      "acceptedAnswers": [
+        "West London",
+        "London"
+      ],
+      "script": "Well, London has many surprises waiting to be discovered. So imagine my surprise when <span class='highlight'>I discovered the amazing Chiswick Park in West London</span>, hidden amongst the houses, right next to the main station."
+    },
+    {
+      "num": 15,
+      "label": "Chiswick House contains: paintings and (15) ___.",
+      "acceptedAnswers": [
+        "furniture"
+      ],
+      "script": "The interior of the building is important, not only because of its beauty but because there are important paintings and <span class='highlight'>furniture</span> in it."
+    },
+    {
+      "num": 16,
+      "label": "Individual ticket for House tour costs: (16) £___.",
+      "acceptedAnswers": [
+        "18",
+        "eighteen"
+      ],
+      "script": "You can join group tours of Chiswick House which take place every weekend. They last an hour and <span class='highlight'>cost eighteen pounds per person</span>. There are also family tickets that cost 38 pounds."
+    },
+    {
+      "num": 17,
+      "label": "Things to buy in flower shop: (17) ___ and souvenirs.",
+      "acceptedAnswers": [
+        "plants"
+      ],
+      "script": "There is also a flower shop where you can buy <span class='highlight'>plants</span> and souvenirs."
+    },
+    {
+      "num": 18,
+      "label": "Group ticket cost for garden tour: (18) £___.",
+      "acceptedAnswers": [
+        "50",
+        "fifty"
+      ],
+      "script": "The garden tour is 6 pounds per person or <span class='highlight'>50 for a group of ten</span>. It takes an hour and a half, after which you will be ready for a meal or a coffee at the restaurant."
+    },
+    {
+      "num": 19,
+      "label": "Starting date of Music Week: (19) ___.",
+      "acceptedAnswers": [
+        "7th June",
+        "7 June",
+        "June 7",
+        "June 7th"
+      ],
+      "script": "Oh, and if you're in London from the <span class='highlight'>7th of June</span>, there is a music week. You can sit on the grass and listen to music from six in the afternoon to ten, every evening."
+    }
+  ]
+}
