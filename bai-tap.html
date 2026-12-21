@@ -673,7 +673,7 @@ function renderMCQ() {
     });
   } else {
     qContainer.classList.add('image-mode');
-    (ex.images || []).forEach(imgSrc => {
+    [].concat(ex.images || []).forEach(imgSrc => {
       const imgEl = document.createElement('img'); imgEl.src = imgSrc; imgEl.alt = 'Đề thi';
       imgEl.addEventListener('error', function() {
         const ph = document.createElement('div'); ph.className = 'img-placeholder';
