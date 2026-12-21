@@ -1,0 +1,86 @@
+
+{
+  "id": "test7-part2",
+  "part": "Part 2",
+  "title": "Simply for PET Test 7 - Part 2 (Multiple Choice)",
+  "type": "mcq",
+  "rightPanelMode": "text",
+  "instruction": "Bạn sẽ nghe 6 đoạn hội thoại ngắn. Với mỗi câu, chọn đáp án đúng A, B hoặc C.",
+  "audio": "audio/test7-part2.mp3",
+  "fullScript": [
+    "<b>Question 8. You will hear two friends talking about a new girl in their class.</b><br>Boy: Have you had a chance to talk to that new girl?<br>Girl: Oh, you mean Jennie? Yes, I have. She is quite shy so it's not easy to chat with her. But I think she is going to be top of the class. She is way ahead in maths.<br>Boy: Yes, she certainly seems amazing at maths, still not better than you though. But I think you are wrong about her being shy. I saw her pushing some younger kids around in the break and telling them to go and get her something to drink.<br>Girl: Are you sure? That doesn't sound like her. And she seemed such a nice girl. I am so disappointed!",
+    "<b>Question 9. You will hear two friends talking about a group's new song.</b><br>Boy: Have you heard that new song by Blitz?<br>Girl: Yes. I heard it yesterday. I guess it's good but I prefer their older stuff. You know, when they were first famous their songs were more original. Now they just sound like all the other groups playing the same sort of music. I guess they don't care so much because they've made lots of money.<br>Boy: You're right about that. They used to be so original back then. But I still think this is a good song.<br>Girl: Yeah sure, but for me just good isn't enough. I don't see myself listening to it that much.",
+    "<b>Question 10. You will hear a girl telling a friend about something she bought online.</b><br>Girl: Look! I got these great running shoes online. I'd been looking for ages but in the shops they were too expensive. I found these at half price.<br>Boy: Wow! They are great. I've wanted a pair of those since they first came out. The trouble is that the last time I bought something online I had to send it back. The size was all wrong and then it took six months to get a refund.<br>Girl: Yes, I guess it can be a bit of a risk, but I've never had any problem.<br>Boy: I guess I was just unlucky! Maybe I should give it another try. My dad has promised to help me.",
+    "<b>Question 11. You will hear two friends talking about their teacher.</b><br>Boy: OK. That's it! I'm going to complain! Mr Jones has given me low marks again!<br>Girl: What? For English Literature? But you are one of the best in class.<br>Boy: But he says that I don't take part in the lessons. But my exam marks were so good! He is completely unfair! It's because I'm not English!<br>Girl: I agree it's not fair. But it's got nothing to do with your nationality. Half the class are not English.<br>Boy: But the highest term mark went to someone who isn't as good as me, but is English.<br>Girl: I'm sure that if you talk to him you'll understand what is going on. And to be fair you are not the most active student in class.",
+    "<b>Question 12. You will hear two friends talking about a new film.</b><br>Boy: Have you seen that new film about that boy lost in the jungle?<br>Girl: Yes, I saw it last week. It was a bit disappointing as a story, although I have to say the scenery was excellent.<br>Boy: Yes, you're right. I've read the book which was much better. The film did not show any of the events which explained the reasons behind the boy's actions. But as you said the scenery was so amazing that it's worth seeing just for that. It has made me want to visit a jungle environment somewhere in the world.<br>Girl: Me too!",
+    "<b>Question 13. You will hear two friends talking about blogs.</b><br>Girl: I want to create a blog but I find it too difficult. There's so much information on the web and everyone's telling you to do different things.<br>Boy: I know. I had the same problems. When I started my blog I knew less than nothing about blogging. But now I'm very familiar with it and my blog's doing pretty well. I receive nice comments from some readers. Do you want me to help you?<br>Girl: I would be grateful if you could that for me."
+  ],
+  "questions": [
+    {
+      "num": 8,
+      "prompt": "What is the boy's opinion of her?",
+      "options": {
+        "A": "She's the best student in the maths class.",
+        "B": "She's not polite with other children.",
+        "C": "She's pleasant to hang out with."
+      },
+      "answer": "B",
+      "script": "Boy: Yes, she certainly seems amazing at maths, still not better than you though. But I think you are wrong about her being shy. <span class='highlight'>I saw her pushing some younger kids around in the break and telling them to go and get her something to drink.</span><br>Girl: Are you sure? That doesn't sound like her. And she seemed such a nice girl. I am so disappointed!"
+    },
+    {
+      "num": 9,
+      "prompt": "They agree that",
+      "options": {
+        "A": "their new song is as good as their old ones.",
+        "B": "they aren't as creative anymore.",
+        "C": "they have copied another band's song."
+      },
+      "answer": "B",
+      "script": "Girl: Yes. I heard it yesterday. I guess it's good but I prefer their older stuff. You know, <span class='highlight'>when they were first famous their songs were more original. Now they just sound like all the other groups playing the same sort of music.</span><br>Boy: <span class='highlight'>You're right about that. They used to be so original back then.</span> But I still think this is a good song."
+    },
+    {
+      "num": 10,
+      "prompt": "What does the boy say about his experience?",
+      "options": {
+        "A": "He didn't get his money back immediately.",
+        "B": "He kept being sent the wrong size.",
+        "C": "He was not able to return the item."
+      },
+      "answer": "A",
+      "script": "Boy: Wow! They are great. I've wanted a pair of those since they first came out. The trouble is that the last time I bought something online I had to send it back. <span class='highlight'>The size was all wrong and then it took six months to get a refund.</span>"
+    },
+    {
+      "num": 11,
+      "prompt": "What do they disagree about?",
+      "options": {
+        "A": "whether their teacher is being reasonable or not",
+        "B": "which student got the highest mark",
+        "C": "whether the boy's exam marks were good"
+      },
+      "answer": "A",
+      "script": "Boy: But he says that I don't take part in the lessons. But my exam marks were so good! <span class='highlight'>He is completely unfair! It's because I'm not English!</span><br>Girl: I agree it's not fair. But it's got nothing to do with your nationality. Half the class are not English.<br>Boy: But the highest term mark went to someone who isn't as good as me, but is English.<br>Girl: <span class='highlight'>I'm sure that if you talk to him you'll understand what is going on. And to be fair you are not the most active student in class.</span>"
+    },
+    {
+      "num": 12,
+      "prompt": "What does the boy think?",
+      "options": {
+        "A": "The film was better than the book.",
+        "B": "The book was more detailed than the film.",
+        "C": "The film was not worth watching just for the scenery."
+      },
+      "answer": "B",
+      "script": "Boy: Yes, you're right. <span class='highlight'>I've read the book which was much better. The film did not show any of the events which explained the reasons behind the boy's actions.</span> But as you said the scenery was so amazing that it's worth seeing just for that."
+    },
+    {
+      "num": 13,
+      "prompt": "How does the boy feel about his blog now?",
+      "options": {
+        "A": "confused by online information about blogs",
+        "B": "confident that he has a nice blog",
+        "C": "disappointed by the comments he has received"
+      },
+      "answer": "B",
+      "script": "Boy: I know. I had the same problems. When I started my blog I knew less than nothing about blogging. <span class='highlight'>But now I'm very familiar with it and my blog's doing pretty well. I receive nice comments from some readers.</span> Do you want me to help you?"
+    }
+  ]
+}
