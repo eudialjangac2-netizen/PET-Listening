@@ -1,4 +1,3 @@
-
 {
   "id": "test8-part1",
   "part": "Part 1",
@@ -7,7 +6,7 @@
   "rightPanelMode": "image",
   "instruction": "Bạn sẽ nghe 7 đoạn hội thoại ngắn. Với mỗi câu, chọn đáp án đúng A, B hoặc C.",
   "audio": "audio/test8-part1.mp3",
-  "images": "images/test8-part1.png",
+  "images": ["images/test8-part1.png"],
   "fullScript": [
     "<b>Question 1. What will the children see last?</b><br>Woman: Now, boys and girls, follow me into the art gallery. In this room you can see pictures of beautiful places around the world made by young artists. Next door are pictures of famous athletes by the artist and former tennis champion, Mario Brown. We'll visit that at the end of the tour, in order to have some time to talk to Mario and ask him whatever you want. But before that, I'll take you into the garden where some modern bracelets and necklaces are displayed. You can buy a piece if you want - they are on a special offer.",
     "<b>Question 2. What is the boy's mum going to order?</b><br>Boy: Do you need any help with the shopping mum for my birthday party?<br>Mum: Well, I thought I'd just get it online. It's a lot easier and if I spend over thirty pounds there is no delivery charge. I need quite a lot of food for tonight. I got the soft drinks yesterday but I'll order a few more.<br>Boy: But I'm going to town anyway. Shall I get fresh vegetables from the shop there?<br>Mum: Well, you could. I could get those online but they are fresher in town. We need bread from that bakery too.<br>Boy: Right. Ring me if you think of anything else.",
