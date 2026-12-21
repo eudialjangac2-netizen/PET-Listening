@@ -1,0 +1,81 @@
+
+{
+  "id": "test8-part4",
+  "part": "Part 4",
+  "title": "Simply for PET - Test 8 - Part 4 (Multiple Choice)",
+  "type": "mcq",
+  "rightPanelMode": "text",
+  "instruction": "Bạn sẽ nghe 1 đoạn hội thoại chung cho 6 câu từ 20 đến 25. Với mỗi câu, chọn đáp án đúng A, B hoặc C.",
+  "audio": "audio/test8-part4.mp3",
+  "fullScript": [
+    "<b>Questions 20-25.</b><br><br><b>Man:</b> Sarah, you write a regular blog for and about teenagers. How did you learn how to do that?<br><br><b>Sarah:</b> I’d started reading other blogs that people were writing and thought it was a good idea. None of my friends were doing it so I looked on You Tube to get information as to how to start a blog. I thought it would be interesting for school children and young people at college.<br><br><b>Man:</b> Why did you focus on teenage issues?<br><br><b>Sarah:</b> It’s not that I wanted to keep older people away from my blogs. In fact older people are really interesting and can give some good advice to teenagers. It’s just that I’m a teenager so it made more sense to write about things that affect my generation because I know how they feel.<br><br><b>Man:</b> How were you feeling about writing your blog in the beginning?<br><br><b>Sarah:</b> I was excited because I had plenty of free time to write it, but I wasn’t sure how well it would do and if anyone would even be interested in what I had to say. After all it would have been embarrassing if no one read it or no one joined in with the discussions.<br><br><b>Man:</b> How much time do you spend working on your blog?<br><br><b>Sarah:</b> Actually I spend quite a lot of time working on my blog as it has become an important part of my life. I work on it every day for about four to five hours even at the weekends. Sometimes it’s during the day and sometimes it’s in the evenings. It depends on what I am doing. Some days I do a bit of work in the morning then I go back to it in the evening.<br><br><b>Man:</b> What would you say is the topic that is of most interest to teenagers today?<br><br><b>Sarah:</b> You’d expect it to be music, sport and education but without a doubt young people are really worried about the world around them. There is a growing movement among young people these days to try and make governments more seriously informed about pollution and the protection of animals and plants.<br><br><b>Man:</b> Finally Sarah, how has writing a blog changed your life?<br><br><b>Sarah:</b> I have had to become better at using a computer, but I’m no expert. I wouldn’t say I have made new friends from it even though I obviously talk to people about subjects that come up. I can say however that I have learned a lot about many different subjects through the replies that people send to my blog.<br><br><b>Man:</b> Thank you for talking to us Sarah."
+  ],
+  "questions": [
+    {
+      "num": 20,
+      "prompt": "How did Sarah learn how to start a blog?",
+      "options": {
+        "A": "She learned from the internet.",
+        "B": "She did a course at college.",
+        "C": "She asked someone she knew."
+      },
+      "answer": "A",
+      "script": "I’d started reading other blogs that people were writing and thought it was a good idea. None of my friends were doing it so <span class='highlight'>I looked on You Tube to get information as to how to start a blog.</span> I thought it would be interesting for school children and young people at college."
+    },
+    {
+      "num": 21,
+      "prompt": "Why did Sarah choose to focus on teenagers?",
+      "options": {
+        "A": "They are more interesting than older people.",
+        "B": "She doesn’t like older people.",
+        "C": "She understands how they feel better."
+      },
+      "answer": "C",
+      "script": "It’s not that I wanted to keep older people away from my blogs. In fact older people are really interesting and can give some good advice to teenagers. <span class='highlight'>It’s just that I’m a teenager so it made more sense to write about things that affect my generation because I know how they feel.</span>"
+    },
+    {
+      "num": 22,
+      "prompt": "How did Sarah feel when she first started to write her blog?",
+      "options": {
+        "A": "worried that she wouldn’t have time to do it",
+        "B": "anxious that no one would read it",
+        "C": "confident that it would be a big success"
+      },
+      "answer": "B",
+      "script": "I was excited because I had plenty of free time to write it, <span class='highlight'>but I wasn’t sure how well it would do and if anyone would even be interested in what I had to say. After all it would have been embarrassing if no one read it or no one joined in with the discussions.</span>"
+    },
+    {
+      "num": 23,
+      "prompt": "How much time does Sarah spend writing her blog?",
+      "options": {
+        "A": "about four hours every weekend",
+        "B": "four to five hours every evening",
+        "C": "four to five hours a day"
+      },
+      "answer": "C",
+      "script": "Actually I spend quite a lot of time working on my blog as it has become an important part of my life. <span class='highlight'>I work on it every day for about four to five hours even at the weekends.</span> Sometimes it’s during the day and sometimes it’s in the evenings. It depends on what I am doing. Some days I do a bit of work in the morning then I go back to it in the evening."
+    },
+    {
+      "num": 24,
+      "prompt": "What does Sarah say teenagers are most interested in now?",
+      "options": {
+        "A": "the environment",
+        "B": "sport",
+        "C": "education"
+      },
+      "answer": "A",
+      "script": "You’d expect it to be music, sport and education but <span class='highlight'>without a doubt young people are really worried about the world around them. There is a growing movement among young people these days to try and make governments more seriously informed about pollution and the protection of animals and plants.</span>"
+    },
+    {
+      "num": 25,
+      "prompt": "What effect has Sarah’s blog had on her life?",
+      "options": {
+        "A": "She’s made lots of new friends.",
+        "B": "She’s gained useful knowledge in various subjects.",
+        "C": "She’s become an expert at using a computer."
+      },
+      "answer": "B",
+      "script": "I have had to become better at using a computer, but I’m no expert. I wouldn’t say I have made new friends from it even though I obviously talk to people about subjects that come up. <span class='highlight'>I can say however that I have learned a lot about many different subjects through the replies that people send to my blog.</span>"
+    }
+  ]
+}
