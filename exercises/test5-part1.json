@@ -1,0 +1,59 @@
+{
+  "id": "test5-part1",
+  "part": "Part 1",
+  "title": "Simply for PET - Test 5 - Part 1 (Multiple Choice Pictures)",
+  "type": "mcq",
+  "rightPanelMode": "image",
+  "instruction": "Bạn sẽ nghe 7 đoạn hội thoại ngắn. Với mỗi câu, chọn đáp án đúng A, B hoặc C.",
+  "audio": "audio/test5-part1.mp3",
+  "images": [
+    "images/test5-part1-trang1.jpg",
+    "images/test5-part1-trang2.jpg"
+  ],
+  "fullScript": [
+    "<b>Question 1. How had the girl expected to travel?</b><br>Boy: Hi Jen. I hear you are going on holiday. What happened?<br>Girl: Well, at first we had thought of coming by rail but we found out at the last minute they aren’t running today. Something about the weather being so bad ...<br>Boy: Of course, the snow I guess. I should have warned you. It would have been better to fly. It’s only an hour. My dad could have picked you up at the airport.<br>Girl: Don’t worry about it. Actually, in the end we got a lift with a friend whose Mum was coming down on business. So it all worked out fine.",
+    "<b>Question 2. Which skirt did the girl buy?</b><br>Girl: I bought a new skirt last week.<br>Boy: The long one with a nice belt?<br>Girl: No, it was too long and it wasn’t comfortable at all. The new one’s short and it’s got stripes. There was another one which was also short but it had some big buttons that I didn’t like very much. I think I’ve made the right choice. I’m looking forward to wearing it at the school party next Saturday.",
+    "<b>Question 3. What is the weather forecast for Saturday?</b><br>Man: Good evening. And here’s the weather forecast for the whole country for Friday, Saturday and Sunday. Well, as you can see we are in for some heavy rain during Friday. Thunder and strong winds in the west will spread east as the day goes on. However this will be followed by milder weather on Saturday, still cloudy though. On Sunday there will be sunshine over most of the country. Enjoy it, because temperatures will be dropping from Monday.",
+    "<b>Question 4. Which book has the boy already bought?</b><br>Boy: I’m very happy that the school is finished.<br>Girl: Yes. I like the summer. I want to buy a new book to read on the beach while sunbathing. I’ll go to a nice island with my parents and my cousins for a month.<br>Boy: I’ve already bought one called ‘Climbing Mount Everest’. A young teenager describes his experience of climbing. It must be very interesting. I’ve also ordered two more books; one about animals and the other about sailing but the shop assistant at the bookshop told me that they won’t be come in until Thursday.",
+    "<b>Question 5. Which lesson did the girl have first?</b><br>Girl: Today I had a great time at school. I had Mrs Lane for science and we did an interesting experiment at the school’s lab. We had to wear gloves and special glasses. Then I had Mrs Smith for maths. Oh, no! First we had maths and then science. Although I was afraid of having a test she told us that we’ll write next week so I’m happy that I can prepare much better until then. At the end of the day we had art with Mrs Edison. It’s nice that the programme changed as we had art first, but Mrs Edison had a small accident with her car and she was a bit delayed.",
+    "<b>Question 6. Who is the girl phoning?</b><br>Girl: Hello... My name’s Fay Hannigan. I have an appointment with you at one thirty but I’m afraid I’m running a bit late. I woke with terrible toothache so it couldn’t be avoided I’m afraid. Then I thought I’d still have the time to pick up some medicine from the chemist after going to the dentist, but there was such a long queue, so that put me even further behind. Anyway, I was thinking that if I’m too late for a cut, I can rebook for the weekend as I’ll be in town shopping with my mother.",
+    "<b>Question 7. What is the boy’s mother going to get?</b><br>Girl: What time are your friends coming to watch the match tonight?<br>Boy: Around 6.00pm. Can we order a pizza?<br>Girl: The place round the corner has closed down. Let’s see what mum’s got in the freezer... ah yes, there’s a frozen pizza and some ice cream for after. Now you need some soft drinks. I’ll tell mum to bring some on her way back from work.<br>Boy: Thanks Laura. You’re a star!"
+  ],
+  "questions": [
+    {
+      "num": 1,
+      "answer": "A",
+      "script": "Girl: <span class='highlight'>Well, at first we had thought of coming by rail</span> but we found out at the last minute they aren’t running today."
+    },
+    {
+      "num": 2,
+      "answer": "B",
+      "script": "Girl: <span class='highlight'>The new one’s short and it’s got stripes.</span>"
+    },
+    {
+      "num": 3,
+      "answer": "C",
+      "script": "Man: <span class='highlight'>However this will be followed by milder weather on Saturday, still cloudy though.</span>"
+    },
+    {
+      "num": 4,
+      "answer": "C",
+      "script": "Boy: <span class='highlight'>I’ve already bought one called ‘Climbing Mount Everest’. A young teenager describes his experience of climbing.</span>"
+    },
+    {
+      "num": 5,
+      "answer": "A",
+      "script": "Girl: <span class='highlight'>First we had maths and then science.</span>"
+    },
+    {
+      "num": 6,
+      "answer": "B",
+      "script": "Girl: <span class='highlight'>Anyway, I was thinking that if I’m too late for a cut, I can rebook for the weekend</span> as I’ll be in town shopping with my mother."
+    },
+    {
+      "num": 7,
+      "answer": "B",
+      "script": "Girl: <span class='highlight'>Now you need some soft drinks. I’ll tell mum to bring some on her way back from work.</span>"
+    }
+  ]
+}
