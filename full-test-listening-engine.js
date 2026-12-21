@@ -6,7 +6,6 @@
 
   const FullTest = {};
 
-  const STUDENT_TEST_CODE = "72PETRB"; // mã xác nhận bài tập (giữ chung với hệ thống Listening hiện tại)
   const TEACHER_NAME = "GVPET72";
   const TEACHER_CODE = "72GRADEBPET";
   // ⚠️ Webhook dùng theo ghi chú "dùng chung toàn hệ thống" — ĐỐI CHIẾU LẠI với
@@ -31,7 +30,6 @@
   let markedSet = new Set();
   let activeTabIndex = 0;
 
-  let studentRoster = null;
   let studentName = "";
   let studentCodeUsed = "";
   let isTeacher = false;
@@ -74,8 +72,7 @@
     wireTabSwitchCounter();
     wireSpamGuards();
 
-    const [rosterList, loadedExercises] = await Promise.all([loadRoster(), loadExercises()]);
-    studentRoster = rosterList;
+    const loadedExercises = await loadExercises();
     exercises = loadedExercises;
 
     if (exercises.length === 0) {
@@ -88,18 +85,6 @@
     wireLoginForm();
     wireTeacherToolbar();
     wirePalette();
-  }
-
-  async function loadRoster() {
-    try {
-      const res = await fetch("students.json");
-      if (!res.ok) throw new Error("HTTP " + res.status);
-      const list = await res.json();
-      return new Map(list.map(s => [String(s.code).toUpperCase(), s.name]));
-    } catch (err) {
-      console.warn("Không tải được students.json", err);
-      return new Map();
-    }
   }
 
   async function loadExercises() {
@@ -148,9 +133,13 @@
   // ---------------------------------------------------------------------
   function wireLoginForm() {
     document.getElementById("ftStartBtn").addEventListener("click", handleLogin);
+    document.getElementById("ftStudentCode").addEventListener("input", (e) => {
+      const isGV = e.target.value.trim().toUpperCase() === TEACHER_NAME;
+      document.getElementById("ftPassGroup").style.display = isGV ? "" : "none";
+    });
   }
 
-  function handleLogin() {
+  async function handleLogin() {
     const codeInput = (document.getElementById("ftStudentCode").value || "").trim();
     const accessInput = (document.getElementById("ftAccessCode").value || "").trim();
     const errEl = document.getElementById("ftLoginErr");
@@ -158,7 +147,8 @@
 
     if (!codeInput) { alert("Vui lòng nhập Mã học sinh!"); return; }
 
-    if (codeInput === TEACHER_NAME && accessInput === TEACHER_CODE) {
+    if (codeInput.toUpperCase() === TEACHER_NAME) {
+      if (accessInput !== TEACHER_CODE) { errEl.textContent = "❌ Mật khẩu giáo viên không đúng."; return; }
       isTeacher = true;
       antiCheatBypassed = true;
       studentName = "Giáo viên (QA)";
@@ -169,20 +159,20 @@
       return;
     }
 
-    if (accessInput !== STUDENT_TEST_CODE) {
-      alert("Mã xác nhận bài tập không đúng!");
-      return;
-    }
-
-    const matchedName = studentRoster ? studentRoster.get(codeInput.toUpperCase()) : undefined;
-    if (!matchedName) {
-      errEl.textContent = "Mã học sinh không có trong danh sách lớp. Kiểm tra lại hoặc hỏi giáo viên.";
-      return;
-    }
+    const btn = document.getElementById("ftStartBtn");
+    if (btn.disabled) return;
+    btn.disabled = true;
+    errEl.textContent = "⏳ Đang kiểm tra mã...";
+    const code = normalizeStudentCode(codeInput);
+    let matchedName = "";
+    try { matchedName = await lookupStudentName(code); }
+    catch (err) { errEl.textContent = HS_NO_CONNECT; btn.disabled = false; return; }
+    if (!matchedName) { errEl.textContent = HS_NOT_FOUND; btn.disabled = false; return; }
+    errEl.textContent = "";
 
     isTeacher = false;
     studentName = matchedName;
-    studentCodeUsed = codeInput.toUpperCase();
+    studentCodeUsed = code;
     startApp();
   }
 
