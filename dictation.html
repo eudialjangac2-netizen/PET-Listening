@@ -256,9 +256,10 @@
     <div class="whale-hero"><img src="whale-mascot.png" alt="Cá Voi Bay" onerror="this.style.display='none'">
       <h1 style="font-size: 24px; margin: 4px 0 2px; color: var(--accent-deep);" id="login-title">Chép chính tả</h1>
       <p style="color: var(--muted); margin-top:0;">Cá Voi Bay 🐋 · Cùng cá voi bay qua từng câu</p></div>
-    <form class="login-form" onsubmit="return doLogin(event)">
-      <label>Họ và tên</label><input type="text" id="login-name" placeholder="VD: Nguyễn Văn A" required autocomplete="off">
-      <label>Mã lớp</label><input type="text" id="login-code" placeholder="Nhập mã lớp" required autocomplete="off">
+    <form class="login-form" onsubmit="doLogin(event); return false;">
+      <label>Mã học sinh</label>
+      <input type="text" id="login-code" placeholder="VD: C260000AB" required autocomplete="off" oninput="toggleTeacherPass()">
+      <input type="password" id="login-pass" placeholder="Mật khẩu giáo viên" autocomplete="off" style="display:none">
       <div class="login-error" id="login-error"></div>
       <button type="submit" class="btn btn-primary">🐋 Bắt đầu bay</button>
     </form></div></div>
@@ -304,6 +305,7 @@
 </div>
 
 <script src="config.js"></script>
+<script src="hs-login.js"></script>
 <script>
 /* ============================================================
    CHÉP CHÍNH TẢ – dữ liệu: dictation/<id>.json  (+ audio lấy từ exercises/<id>.json)
@@ -358,14 +360,31 @@ async function loadAll(id){
 }
 
 /* ---------- Đăng nhập ---------- */
-function doLogin(e){
+function toggleTeacherPass() {
+  const isGV = document.getElementById('login-code').value.trim().toUpperCase() === TEACHER_NAME_KEY;
+  document.getElementById('login-pass').style.display = isGV ? '' : 'none';
+}
+
+let loggingIn = false;
+async function doLogin(e) {
   e.preventDefault();
-  const name=$('login-name').value.trim(), code=$('login-code').value.trim(), err=$('login-error');
-  if(!name){ err.textContent='Vui lòng nhập họ và tên.'; return false; }
-  if(name===TEACHER_NAME_KEY && code===TEACHER_CODE_KEY) currentUser={type:'teacher',name};
-  else if(code===STUDENT_CLASS_CODE) currentUser={type:'student',name};
-  else { err.textContent='❌ Mã lớp không đúng, vui lòng kiểm tra lại.'; return false; }
-  err.textContent='';
+  if (loggingIn) return false;
+  const code = normalizeStudentCode(document.getElementById('login-code').value);
+  const errEl = document.getElementById('login-error');
+  if (code === TEACHER_NAME_KEY) {
+    if (document.getElementById('login-pass').value.trim() !== TEACHER_CODE_KEY) { errEl.textContent = "❌ Mật khẩu giáo viên không đúng."; return false; }
+    currentUser = { type: 'teacher', name: code };
+  } else {
+    loggingIn = true;
+    errEl.textContent = "⏳ Đang kiểm tra mã...";
+    let name = "";
+    try { name = await lookupStudentName(code); }
+    catch (err) { errEl.textContent = HS_NO_CONNECT; return false; }
+    finally { loggingIn = false; }
+    if (!name) { errEl.textContent = HS_NOT_FOUND; return false; }
+    currentUser = { type: 'student', name: name, code: code };
+  }
+  errEl.textContent = "";
   setWatermark(currentUser.name+' - '+exercise.id+' - '+formatVNDateShort(new Date()));
   document.body.classList.toggle('is-teacher',isTeacher());
   $('btn-logout').style.display='flex';
@@ -376,7 +395,7 @@ function doLogin(e){
 }
 function logout(){
   stopPlay(); currentUser=null; document.body.style.backgroundImage=''; document.body.classList.remove('is-teacher','in-work');
-  $('btn-logout').style.display='none'; $('login-name').value=''; $('login-code').value=''; show('view-login');
+  $('btn-logout').style.display='none'; $('login-code').value=''; $('login-pass').value=''; toggleTeacherPass(); show('view-login');
 }
 
 /* ---------- Từ & so sánh ---------- */
