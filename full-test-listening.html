@@ -248,12 +248,12 @@
 
     <div class="form-group">
       <label for="ftStudentCode">Mã học sinh *</label>
-      <input type="text" id="ftStudentCode" autocomplete="off" placeholder="Vd: 72001ND">
+      <input type="text" id="ftStudentCode" autocomplete="off" placeholder="Vd: C260000AB">
       <div class="field-err" id="ftLoginErr"></div>
     </div>
-    <div class="form-group">
-      <label for="ftAccessCode">Mã xác nhận bài tập *</label>
-      <input type="text" id="ftAccessCode" autocomplete="off">
+    <div class="form-group" id="ftPassGroup" style="display:none;">
+      <label for="ftAccessCode">Mật khẩu giáo viên</label>
+      <input type="password" id="ftAccessCode" autocomplete="off">
     </div>
     <button class="btn-start" id="ftStartBtn">Bắt Đầu Làm Bài</button>
   </div>
@@ -320,6 +320,8 @@
   </div>
 </div>
 
+<script src="config.js"></script>
+<script src="hs-login.js"></script>
 <script src="full-test-listening-render.js"></script>
 <script src="full-test-listening-engine.js"></script>
 </body>
