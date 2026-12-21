@@ -1,0 +1,86 @@
+
+{
+  "id": "test8-part2",
+  "part": "Part 2",
+  "title": "Simply for PET Test 8 - Part 2 (Multiple Choice)",
+  "type": "mcq",
+  "rightPanelMode": "text",
+  "instruction": "Bạn sẽ nghe 6 đoạn hội thoại ngắn. Với mỗi câu, chọn đáp án đúng A, B hoặc C.",
+  "audio": "audio/test8-part2.mp3",
+  "fullScript": [
+    "<b>Question 8. You will hear two friends talking about a new TV show.</b><br>Boy: Have you watched that new talent show on TV yet?<br>Girl: Oh. You mean the one with the singers? Yes, I saw it last week for the first time. I thought it was quite good. I think you have to have a lot of courage to go on TV and have everyone watch you. I'd be embarrassed to do that.<br>Boy: Really? I think it would be fun.<br>Girl: I'm not sure I'd want to have loads of people watching me. I think people watch these shows for the wrong reason. They like to see people get upset when they fail. It's not just about watching talent.",
+    "<b>Question 9. You will hear a girl telling her friend about a new jumper she has bought.</b><br>Girl: I bought this jumper from the big department store last week. I would like to return it.<br>Boy: What's the matter?<br>Girl: As soon as I wore it a huge hole appeared in the sleeve. And then another one here ... look!<br>Boy: You must return it and take a new one without any hole. Do you have the receipt? Because they only accept returns with a receipt.<br>Girl: Oh, no. I threw it away as I didn't expect to have any problems. What should I do now? I want to wear it in the school performance next week. It suits me fine.<br>Boy: I think that you'll have to buy a new one.",
+    "<b>Question 10. You will hear a girl telling a friend about a camping trip.</b><br>Boy: I phoned you at the weekend. Where were you?<br>Girl: Oh! I was camping with a friend. She asked me if I'd like to go and stupidly I said yes! Never again!<br>Boy: I love camping! What was the problem? The weather?<br>Girl: No, that was OK. Look, I understand why people like camping. Being close to nature and all that, although I have to say the insects are not so great. I was eaten by mosquitoes! But, getting woken up by the light so early is awful. I'm exhausted!<br>Boy: Yes, I guess that can be difficult if you are not prepared.",
+    "<b>Question 11. You will hear two friends talking about a lesson.</b><br>Boy: Well, I'm glad that's over!<br>Girl: I thought it was good! That's the first time I've really understood everything. What did you think of the teacher?<br>Boy: I prefer the other one. He is more interesting. This one goes on about the same thing for too long.<br>Girl: But that's the point. He explained it so well. We can't all understand maths as easily as you. I need to practise the same thing in order to really understand it. And the fact that he allows us to use a calculator is an advantage.<br>Boy: You're right there. At least it makes everything quicker. But I still prefer the other teacher.",
+    "<b>Question 12. You will hear two friends talking about a film.</b><br>Girl: Well, that was interesting. It was better than I expected.<br>Boy: I thought it was really good. The actors were brilliant. I really felt like I was part of the action.<br>Girl: I suppose so. I thought the main character was a bit weak and the ending was a disappointment. But generally, it was not bad.<br>Boy: Look. The only problem for me was the story. I get depressed by war movies. I'd prefer a more positive topic. I know it's history but I want to leave the cinema feeling relaxed.<br>Girl: Ah! OK. Next week we'll see that new comedy!",
+    "<b>Question 13. You will hear two friends talking about TV programmes.</b><br>Girl: I didn't expect you to be watching a romantic comedy!<br>Boy: Actually, I switched on too early, that's why. I was hoping I'd get to the end of the adverts before my film starts.<br>Girl: Oh, I remember. You were telling me about it earlier. Rather you than me! You know how much I hate action films! There's no real story. It's just people shooting guns and fighting each other.<br>Boy: Well, I'm glad I'm going to watch it alone, then!"
+  ],
+  "questions": [
+    {
+      "num": 8,
+      "prompt": "Why does the girl say that she wouldn't take part in it?",
+      "options": {
+        "A": "She doesn't like failing.",
+        "B": "She feels shy when other people watch her.",
+        "C": "She doesn't have enough talent as a singer."
+      },
+      "answer": "B",
+      "script": "Girl: Oh. You mean the one with the singers? Yes, I saw it last week for the first time. I thought it was quite good. <span class='highlight'>I think you have to have a lot of courage to go on TV and have everyone watch you. I'd be embarrassed to do that.</span><br>Boy: Really? I think it would be fun.<br>Girl: <span class='highlight'>I'm not sure I'd want to have loads of people watching me.</span>"
+    },
+    {
+      "num": 9,
+      "prompt": "What's the problem about her jumper?",
+      "options": {
+        "A": "She didn't like it when she took it home.",
+        "B": "She can't return it until next week.",
+        "C": "She found two holes in it when she got home."
+      },
+      "answer": "C",
+      "script": "Girl: I bought this jumper from the big department store last week. I would like to return it.<br>Boy: What's the matter?<br>Girl: <span class='highlight'>As soon as I wore it a huge hole appeared in the sleeve. And then another one here ... look!</span><br>Boy: You must return it and take a new one without any hole. Do you have the receipt? Because they only accept returns with a receipt.<br>Girl: Oh, no. I threw it away as I didn't expect to have any problems."
+    },
+    {
+      "num": 10,
+      "prompt": "What did she dislike most?",
+      "options": {
+        "A": "There were a lot of insects in the tent.",
+        "B": "The weather was bad.",
+        "C": "She couldn't get enough sleep."
+      },
+      "answer": "C",
+      "script": "Boy: I love camping! What was the problem? The weather?<br>Girl: No, that was OK. Look, I understand why people like camping. Being close to nature and all that, although I have to say the insects are not so great. I was eaten by mosquitoes! <span class='highlight'>But, getting woken up by the light so early is awful. I'm exhausted!</span>"
+    },
+    {
+      "num": 11,
+      "prompt": "What do they agree about?",
+      "options": {
+        "A": "Maths is difficult to understand.",
+        "B": "The other teacher is better.",
+        "C": "Using a calculator is helpful."
+      },
+      "answer": "C",
+      "script": "Girl: But that's the point. He explained it so well. We can't all understand maths as easily as you. I need to practise the same thing in order to really understand it. <span class='highlight'>And the fact that he allows us to use a calculator is an advantage.</span><br>Boy: <span class='highlight'>You're right there. At least it makes everything quicker.</span> But I still prefer the other teacher."
+    },
+    {
+      "num": 12,
+      "prompt": "What was the boy's complaint about it?",
+      "options": {
+        "A": "There was not enough action.",
+        "B": "The subject upsets him.",
+        "C": "He's tired of history movies."
+      },
+      "answer": "B",
+      "script": "Boy: I thought it was really good. The actors were brilliant. I really felt like I was part of the action.<br>Girl: I suppose so. I thought the main character was a bit weak and the ending was a disappointment. But generally, it was not bad.<br>Boy: Look. The only problem for me was the story. <span class='highlight'>I get depressed by war movies. I'd prefer a more positive topic.</span> I know it's history but I want to leave the cinema feeling relaxed."
+    },
+    {
+      "num": 13,
+      "prompt": "What is the boy watching at the moment?",
+      "options": {
+        "A": "a romantic comedy",
+        "B": "adverts",
+        "C": "an action film"
+      },
+      "answer": "A",
+      "script": "Girl: <span class='highlight'>I didn't expect you to be watching a romantic comedy!</span><br>Boy: Actually, I switched on too early, that's why. I was hoping I'd get to the end of the adverts before my film starts.<br>Girl: Oh, I remember. You were telling me about it earlier. Rather you than me! You know how much I hate action films!"
+    }
+  ]
+}
