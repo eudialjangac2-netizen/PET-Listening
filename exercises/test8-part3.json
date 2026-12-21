@@ -1,0 +1,67 @@
+{
+  "id": "test8-part3",
+  "part": "Part 3",
+  "title": "Simply for PET - Test 8 - Part 3 (Gap Fill)",
+  "type": "gapfill",
+  "instruction": "Nghe và điền một hoặc hai từ, một số, một ngày hoặc một giờ vào mỗi chỗ trống.",
+  "audio": "audio/test8-part3.mp3",
+  "noteTitle": "Amazing Holidays",
+  "fullScript": [
+    "<b>Questions 14-19.</b><br>Man: Well, today I want to share with you some amazing ideas for our school trip next month. I've been looking into a new holiday company called Exodus which promises the traveller an unforgettable experience. So let's start with their walking holiday on The Great Wall of China! It took over two thousand years to build and is five thousand and five hundred miles long...! Okay, you won't walk all of that, but it will take you far away from the crowds and the <span class='highlight'>amazing views</span> really make it worth it!<br><br>There is also another extreme walking and climbing experience on Everest! This is a ten-day extreme holiday only for experienced walkers. You join a group and climb to the base camp of the highest mountain on Earth! However, this does not happen in the summer months due to the rainy season, so the last one leaves on the <span class='highlight'>15th of April</span>. Until last year there was another one on the 25th of April, but there isn't anymore.<br><br>But, if walking is not your thing, how about a food holiday on a Vietnam or China Food Adventure Tour! Both holidays have cookery classes and you will get a chance to shop for ingredients at the <span class='highlight'>food markets</span> which are an amazing experience!<br><br>For me the best part is going to the Panda Rescue Centre ... you know ... those lovely black and white bears that you only find in China. You can have a cookery class there and learn to make panda <span class='highlight'>rice balls</span> ... great for kids' parties!<br><br>By the way, if you are chocolate mad, then the Mexico Food Adventure is the one for you. You get to go to the <span class='highlight'>chocolate museum</span> and see how it is produced, plus lots of chocolate cookery classes!<br><br>If you want I'll give you the website address to have a look at all the amazing experiences they offer both you and your parents. It's www dot <span class='highlight'>exodus</span> dot holiday dot com. I'll spell that for you: it's E-X-O-D-U-S."
+  ],
+  "questions": [
+    {
+      "num": 14,
+      "label": "Benefits of The Great Wall of China tour: not overcrowded; excellent (14) ___.",
+      "acceptedAnswers": [
+        "views"
+      ],
+      "script": "Okay, you won't walk all of that, but it will take you far away from the crowds and the <span class='highlight'>amazing views</span> really make it worth it!"
+    },
+    {
+      "num": 15,
+      "label": "Mount Everest: last trip is on (15) ___.",
+      "acceptedAnswers": [
+        "15th April",
+        "15 April",
+        "15th of April",
+        "April 15",
+        "April 15th"
+      ],
+      "script": "However, this does not happen in the summer months due to the rainy season, so the last one leaves on the <span class='highlight'>15th of April</span>. Until last year there was another one on the 25th of April, but there isn't anymore."
+    },
+    {
+      "num": 16,
+      "label": "Cookery holidays: China or Vietnam tour: go to (16) ___ for shopping.",
+      "acceptedAnswers": [
+        "food markets",
+        "food market"
+      ],
+      "script": "Both holidays have cookery classes and you will get a chance to shop for ingredients at the <span class='highlight'>food markets</span> which are an amazing experience!"
+    },
+    {
+      "num": 17,
+      "label": "Panda Rescue Centre: class on making panda (17) ___.",
+      "acceptedAnswers": [
+        "rice balls"
+      ],
+      "script": "You can have a cookery class there and learn to make panda <span class='highlight'>rice balls</span> ... great for kids' parties!"
+    },
+    {
+      "num": 18,
+      "label": "Mexico Food Adventure: visit the (18) ___ museum.",
+      "acceptedAnswers": [
+        "chocolate"
+      ],
+      "script": "If you are chocolate mad, then the Mexico Food Adventure is the one for you. You get to go to the <span class='highlight'>chocolate museum</span> and see how it is produced, plus lots of chocolate cookery classes!"
+    },
+    {
+      "num": 19,
+      "label": "For more information: (19) www.___.holiday.com",
+      "acceptedAnswers": [
+        "exodus"
+      ],
+      "script": "It's www dot <span class='highlight'>exodus</span> dot holiday dot com. I'll spell that for you: it's E-X-O-D-U-S."
+    }
+  ]
+}
