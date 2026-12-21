@@ -1,0 +1,81 @@
+
+{
+  "id": "test7-part4",
+  "part": "Part 4",
+  "title": "Simply for PET - Test 7 - Part 4 (Multiple Choice)",
+  "type": "mcq",
+  "rightPanelMode": "text",
+  "instruction": "Bạn sẽ nghe 1 đoạn hội thoại chung cho 6 câu từ 20 đến 25. Với mỗi câu, chọn đáp án đúng A, B hoặc C.",
+  "audio": "audio/test7-part4.mp3",
+  "fullScript": [
+    "<b>Questions 20-25.</b><br><br><b>Woman:</b> Today, we have Miguel with us who is a young athlete in a very unusual sport - Parkour. Miguel, tell us a bit about this interesting sport. What is the aim of it?<br><br><b>Miguel:</b> Well, it’s a very new sport as it actually started in the 1980s. It was started in France and is also known as Freerunning. The athletes are aimed to move in whichever way they can over and through any area without using any equipment; only the ability of their body and in the fastest and most efficient way. Mostly it is running and jumping which obviously relies on strength and fitness.<br><br><b>Woman:</b> What is the main difficulty in this sport?<br><br><b>Miguel:</b> Well, I’d say self-control and to rely only on yourself. There is no room for being scared. The movements required work all parts of your body and the mind needs to control any worries about height or difficulties the athlete faces.<br><br><b>Woman:</b> What is true about Parkour in the UK?<br><br><b>Miguel:</b> Well, the UK has become the first country in the world to recognise it as a sport. So now it can get financial support from the government. This also means that it could soon be practised in schools as it is an exciting and interesting activity which can develop useful skills in schoolchildren. I think my school will be one of the first to include this kind of sport in the schedule.<br><br><b>Woman:</b> What do you think about a recent video about Parkour? Not everybody seems to like this sport.<br><br><b>Miguel:</b> Yes, mainly because some people do it in cities without the help of safety ropes so there is a danger to athletes as well as people nearby. This was not helped by the video which came out with a Parkour athlete running across Cambridge. Many people didn’t like him as he was filmed on ancient buildings, which they said was against the law and should be forbidden.<br><br><b>Woman:</b> Well, I hear you are going to take part in the Parkour competition on the Greek island of Santorini next month. Is it true?<br><br><b>Miguel:</b> Yes. It will be my first time. It’s an amazing location and a real challenge. The competition is very popular with athletes and can be watched on social media and on TV, which is great for the athletes as they become famous and get offered career opportunities.<br><br><b>Woman:</b> What are your plans for the future? Do you want to become a champion at Parkour or is it just a hobby?<br><br><b>Miguel:</b> I would like to finish my school first and maybe study sports at university. Regarding parkour I really enjoy it but I don’t think I would like to be a professional Parkour trainer.<br><br><b>Woman:</b> Thanks Miguel. I’m sure many young people will be inspired to start Parkour after this."
+  ],
+  "questions": [
+    {
+      "num": 20,
+      "prompt": "What are Parkour athletes expected to do?",
+      "options": {
+        "A": "use their body as well as equipment to move across an area.",
+        "B": "use equipment efficiently to get from one point to another.",
+        "C": "use only their body to move across a challenging area."
+      },
+      "answer": "C",
+      "script": "Well, it’s a very new sport as it actually started in the 1980s. It was started in France and is also known as Freerunning. <span class='highlight'>The athletes are aimed to move in whichever way they can over and through any area without using any equipment; only the ability of their body and in the fastest and most efficient way.</span> Mostly it is running and jumping which obviously relies on strength and fitness."
+    },
+    {
+      "num": 21,
+      "prompt": "What do most athletes find hard to do, according to Miguel?",
+      "options": {
+        "A": "use every part of their body",
+        "B": "control their fear",
+        "C": "use equipment to jump from great heights"
+      },
+      "answer": "B",
+      "script": "<span class='highlight'>Well, I’d say self-control and to rely only on yourself. There is no room for being scared.</span> The movements required work all parts of your body and <span class='highlight'>the mind needs to control any worries about height or difficulties the athlete faces.</span>"
+    },
+    {
+      "num": 22,
+      "prompt": "Miguel says that, in the UK, Parkour",
+      "options": {
+        "A": "has already been recognised as a sport.",
+        "B": "has already been part of school sports.",
+        "C": "is a well-paid sport to be involved in."
+      },
+      "answer": "A",
+      "script": "Well, <span class='highlight'>the UK has become the first country in the world to recognise it as a sport.</span> So now it can get financial support from the government. This also means that it could soon be practised in schools as it is an exciting and interesting activity which can develop useful skills in schoolchildren. I think my school will be one of the first to include this kind of sport in the schedule."
+    },
+    {
+      "num": 23,
+      "prompt": "What does Miguel say about the video?",
+      "options": {
+        "A": "It was positive for the sport.",
+        "B": "It had a negative effect.",
+        "C": "It was prohibited."
+      },
+      "answer": "B",
+      "script": "Yes, mainly because some people do it in cities without the help of safety ropes so there is a danger to athletes as well as people nearby. <span class='highlight'>This was not helped by the video which came out with a Parkour athlete running across Cambridge. Many people didn’t like him as he was filmed on ancient buildings, which they said was against the law and should be forbidden.</span>"
+    },
+    {
+      "num": 24,
+      "prompt": "What does Miguel say about the competition in Santorini?",
+      "options": {
+        "A": "People can only watch it online.",
+        "B": "It will be quite easy for him to do well in it.",
+        "C": "He could be offered a job because of it."
+      },
+      "answer": "C",
+      "script": "Yes. It will be my first time. It’s an amazing location and a real challenge. The competition is very popular with athletes and can be watched on social media and on TV, <span class='highlight'>which is great for the athletes as they become famous and get offered career opportunities.</span>"
+    },
+    {
+      "num": 25,
+      "prompt": "In the future Miguel wants to",
+      "options": {
+        "A": "study sports at university.",
+        "B": "deal with Parkour as a job.",
+        "C": "stop school to practise Parkour."
+      },
+      "answer": "A",
+      "script": "<span class='highlight'>I would like to finish my school first and maybe study sports at university.</span> Regarding parkour I really enjoy it but I don’t think I would like to be a professional Parkour trainer."
+    }
+  ]
+}
