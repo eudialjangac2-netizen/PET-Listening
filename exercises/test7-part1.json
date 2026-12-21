@@ -1,4 +1,3 @@
-
 {
   "id": "test7-part1",
   "part": "Part 1",
@@ -6,8 +5,8 @@
   "type": "mcq",
   "rightPanelMode": "image",
   "instruction": "Bạn sẽ nghe 7 đoạn hội thoại ngắn. Với mỗi câu, chọn đáp án đúng A, B hoặc C.",
-  "audio": "audio/test7-part1.mp3",
-  "images": "images/test7-part1.png",
+  "audio": "test7-part1.mp3",
+  "images": ["images/test7-part1.png"],
   "fullScript": [
     "<b>Question 1. Which job has the girl decided to do?</b><br>Boy: Have you thought what job you would like to do?<br>Girl: Mmm, I think that as I'm a very sociable person I could become a shop assistant.<br>Boy: You'd be good at that.<br>Girl: Maybe, but my mum says that kind of work can be quite tiring as I will have to deal with difficult customers sometimes.<br>Boy: Why don't you become a teacher? You're very good at explaining things to others.<br>Girl: Good idea. But I like better to work as a nurse. I enjoy looking after people who are sick. So that's what I'll do.<br>Boy: OK, but I still think that being a teacher would be an excellent job for you.",
     "<b>Question 2. What will the boy order?</b><br>Boy: How about ordering a pizza from the place down the road?<br>Girl: You can order a small pizza if you like but I want only a salad.<br>Boy: Why? Are you on a diet?<br>Girl: No, but I don't like the pizza from this place. I only prefer their burgers.<br>Boy: So, do you want to order burgers and chips for both of us?<br>Girl: Now that I think the last time I ate a burger from that place it wasn't well cooked. So just a salad.<br>Boy: OK then! I'll take my first choice.",
