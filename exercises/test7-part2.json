@@ -1,4 +1,3 @@
-
 {
   "id": "test7-part2",
   "part": "Part 2",
@@ -6,7 +5,7 @@
   "type": "mcq",
   "rightPanelMode": "text",
   "instruction": "Bạn sẽ nghe 6 đoạn hội thoại ngắn. Với mỗi câu, chọn đáp án đúng A, B hoặc C.",
-  "audio": "audio/test7-part2.mp3",
+  "audio": "test7-part2.mp3",
   "fullScript": [
     "<b>Question 8. You will hear two friends talking about a new girl in their class.</b><br>Boy: Have you had a chance to talk to that new girl?<br>Girl: Oh, you mean Jennie? Yes, I have. She is quite shy so it's not easy to chat with her. But I think she is going to be top of the class. She is way ahead in maths.<br>Boy: Yes, she certainly seems amazing at maths, still not better than you though. But I think you are wrong about her being shy. I saw her pushing some younger kids around in the break and telling them to go and get her something to drink.<br>Girl: Are you sure? That doesn't sound like her. And she seemed such a nice girl. I am so disappointed!",
     "<b>Question 9. You will hear two friends talking about a group's new song.</b><br>Boy: Have you heard that new song by Blitz?<br>Girl: Yes. I heard it yesterday. I guess it's good but I prefer their older stuff. You know, when they were first famous their songs were more original. Now they just sound like all the other groups playing the same sort of music. I guess they don't care so much because they've made lots of money.<br>Boy: You're right about that. They used to be so original back then. But I still think this is a good song.<br>Girl: Yeah sure, but for me just good isn't enough. I don't see myself listening to it that much.",
