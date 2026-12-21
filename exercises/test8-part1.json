@@ -1,60 +1,57 @@
 
 {
-  "id": "test7-part1",
+  "id": "test8-part1",
   "part": "Part 1",
-  "title": "Simply for PET - Test 7 - Part 1 (Multiple Choice Pictures)",
+  "title": "Simply for PET - Test 8 - Part 1 (Multiple Choice Pictures)",
   "type": "mcq",
   "rightPanelMode": "image",
   "instruction": "Bạn sẽ nghe 7 đoạn hội thoại ngắn. Với mỗi câu, chọn đáp án đúng A, B hoặc C.",
-  "audio": "audio/test7-part1.mp3",
-  "images": [
-    "images/test7-part1-trang1.jpg",
-    "images/test7-part1-trang2.jpg"
-  ],
+  "audio": "audio/test8-part1.mp3",
+  "images": "images/test8-part1.png",
   "fullScript": [
-    "<b>Question 1. Which job has the girl decided to do?</b><br>Boy: Have you thought what job you would like to do?<br>Girl: Mmm, I think that as I'm a very sociable person I could become a shop assistant.<br>Boy: You'd be good at that.<br>Girl: Maybe, but my mum says that kind of work can be quite tiring as I will have to deal with difficult customers sometimes.<br>Boy: Why don't you become a teacher? You're very good at explaining things to others.<br>Girl: Good idea. But I like better to work as a nurse. I enjoy looking after people who are sick. So that's what I'll do.<br>Boy: OK, but I still think that being a teacher would be an excellent job for you.",
-    "<b>Question 2. What will the boy order?</b><br>Boy: How about ordering a pizza from the place down the road?<br>Girl: You can order a small pizza if you like but I want only a salad.<br>Boy: Why? Are you on a diet?<br>Girl: No, but I don't like the pizza from this place. I only prefer their burgers.<br>Boy: So, do you want to order burgers and chips for both of us?<br>Girl: Now that I think the last time I ate a burger from that place it wasn't well cooked. So just a salad.<br>Boy: OK then! I'll take my first choice.",
-    "<b>Question 3. Which activity does the girl not do anymore?</b><br>Boy: I want to start a new hobby. I was thinking about table tennis. I've seen you playing and I think it's quite interesting.<br>Girl: Although I've given up as I don't have enough time to play anymore I still think that it's worth trying it. I joined the school's volleyball team three weeks ago and I spend my whole time in practising for next Sunday's match.<br>Boy: It's a shame you were pretty good. Do you still have guitar lessons? Or you've stopped them as well?<br>Girl: No. I didn't need to as guitar lessons are once a week and last only an hour.",
-    "<b>Question 4. What does the boy want to buy tomorrow?</b><br>Boy: Hi Maria. I'm calling you to ask you to go shopping tomorrow morning. I need to help me buy a new coat as next month I'll go on a school trip to Iceland. I had also thought to buy a new scarf and gloves but my mum said to take my brother's ones. Although I like his scarf and I'll take it with me, his gloves aren't my size. Mum said that she will buy me a new pair that she had seen online. So please can we meet tomorrow at the big department store after school? You always help me to buy clothes that suit me fine.",
-    "<b>Question 5. Which is the boy's sister?</b><br>Girl: Who is your sister in this photo? Is she the one with long, dark hair?<br>Boy: No. My sister has short hair and she also wears glasses. Fortunately in this picture she doesn't wear this terrible hat that she always wears during the summer months. I tell her that it doesn't suit her and that it's very old-fashioned but she keeps saying that it protects her head from sun.<br>Girl: Anyway I can see her now and she's very beautiful.",
-    "<b>Question 6. What sort of film will they see?</b><br>Girl: How about going to see that new adventure movie tonight?<br>Boy: It hasn't got good reviews. I read that the acting isn't that great.<br>Girl: There's also the new movie with Matt Dylan at the same cinema. That might be good.<br>Boy: You know I'm not keen on romantic films. You can go and see that with Lorna. Any good detective movies on?<br>Girl: There's one at the Odeon. But I think we have seen it. You know the one with detective Purcell?<br>Boy: Oh, that? You're right. So I guess we ignore the reviews and see the first one.",
-    "<b>Question 7. Where does the girl want to go on holiday?</b><br>Boy: Where do you go on holiday this summer?<br>Girl: I don't know. But I'd prefer to go to an island and not to the mountains as we usually do with my parents. My mum says that because we live near the sea she needs a change on her holiday so we always go to the mountains and sleep in tents or to big cities and visit museums all the time. I don't like either of them."
+    "<b>Question 1. What will the children see last?</b><br>Woman: Now, boys and girls, follow me into the art gallery. In this room you can see pictures of beautiful places around the world made by young artists. Next door are pictures of famous athletes by the artist and former tennis champion, Mario Brown. We'll visit that at the end of the tour, in order to have some time to talk to Mario and ask him whatever you want. But before that, I'll take you into the garden where some modern bracelets and necklaces are displayed. You can buy a piece if you want - they are on a special offer.",
+    "<b>Question 2. What is the boy's mum going to order?</b><br>Boy: Do you need any help with the shopping mum for my birthday party?<br>Mum: Well, I thought I'd just get it online. It's a lot easier and if I spend over thirty pounds there is no delivery charge. I need quite a lot of food for tonight. I got the soft drinks yesterday but I'll order a few more.<br>Boy: But I'm going to town anyway. Shall I get fresh vegetables from the shop there?<br>Mum: Well, you could. I could get those online but they are fresher in town. We need bread from that bakery too.<br>Boy: Right. Ring me if you think of anything else.",
+    "<b>Question 3. What is the weather forecast for tomorrow?</b><br>Man: Good evening. And here's the weather forecast for the whole country for the week. Well, we started on Monday with cloudy weather for most of us, but that cleared up yesterday so it only lasted a day. As you can see we are in for some sunshine and warmer weather over the weekend. However, before we get there, we are going to have heavy rain and thunderstorms starting from tonight and continuing for two days until Friday. But don't worry, after a nice weekend we can expect temperatures to climb and there will be plenty of sunshine!",
+    "<b>Question 4. What did the boy do on Sunday?</b><br>Girl: Did you have a good weekend?<br>Boy: Yes, I went out with some friends on Sunday.<br>Girl: Where did you go?<br>Boy: Well, they wanted to play either hockey or rugby. I said I'd rather play badminton, but they weren't so keen on the idea. Anyway we tried to get into the rugby court, but there was a big rugby competition going on in there. We also can't get into the hockey court because it is closed on Sundays. So we did what I wanted in the end and it was really great.",
+    "<b>Question 5. Which activity hasn't the boy done while on holiday?</b><br>Girl: Hi Lucas, how was your winter holiday? Did you do lots of skiing?<br>Boy: I did yeah. I'm pleased I did a course last year. It meant that this year I didn't have any problem moving on the snow. And I was able to try horse riding too. It wasn't that easy actually.<br>Girl: Did you do ice skating, too?<br>Boy: No. In fact I haven't tried it at all. Maybe I should have a course at first as I did for skiing and then have a try. I think it's a bit dangerous.",
+    "<b>Question 6. What will the girl bring for the picnic?</b><br>Girl: Hi, it's Lucy. Just phoning to see if I should bring anything for the picnic? I can bring some delicious sausages my mum bought yesterday from the supermarket.<br>Boy: We already have lots of sausages. Thanks.<br>Girl: Then, I could bring some burgers.<br>Boy: Well, Maria's made about ten.<br>Girl: Oh, what will I bring then? Maybe a dessert? Don't tell me that someone else has made a dessert?<br>Boy: Dimitra had said that she had made a chocolate cake but she didn't at last. So you can bring this.<br>Girl: Great!",
+    "<b>Question 7. Where can you buy ice cream?</b><br>Man: Good afternoon boys and girls. You still have 10 minutes before the play begins if you'd like to get a programme from one of our programme sellers by the main entrance. They will also be selling ice creams during a short, 15-minute interval outside the theatre cafe. Fresh juice may be purchased from the bar which is next to the cafe. You will see your teachers here having a drink. I do hope that you will enjoy the show today and I look forward to seeing you all at our next play very soon!"
   ],
   "questions": [
     {
       "num": 1,
       "answer": "C",
-      "script": "Girl: <span class='highlight'>But I like better to work as a nurse. I enjoy looking after people who are sick. So that's what I'll do.</span>"
+      "script": "Woman: <span class='highlight'>Next door are pictures of famous athletes by the artist and former tennis champion, Mario Brown. We'll visit that at the end of the tour</span>, in order to have some time to talk to Mario and ask him whatever you want."
     },
     {
       "num": 2,
-      "answer": "B",
-      "script": "Boy: <span class='highlight'>How about ordering a pizza from the place down the road?</span><br>Boy: OK then! <span class='highlight'>I'll take my first choice.</span>"
+      "answer": "C",
+      "script": "Mum: <span class='highlight'>I got the soft drinks yesterday but I'll order a few more.</span>"
     },
     {
       "num": 3,
-      "answer": "A",
-      "script": "Boy: I was thinking about table tennis. I've seen you playing and I think it's quite interesting.<br>Girl: <span class='highlight'>Although I've given up as I don't have enough time to play anymore</span> I still think that it's worth trying it."
+      "answer": "B",
+      "script": "Man: <span class='highlight'>However, before we get there, we are going to have heavy rain and thunderstorms starting from tonight and continuing for two days until Friday.</span>"
     },
     {
       "num": 4,
-      "answer": "B",
-      "script": "Boy: <span class='highlight'>I need to help me buy a new coat as next month I'll go on a school trip to Iceland.</span>"
+      "answer": "C",
+      "script": "Boy: <span class='highlight'>I said I'd rather play badminton</span>, but they weren't so keen on the idea. Anyway we tried to get into the rugby court, but there was a big rugby competition going on in there. We also can't get into the hockey court because it is closed on Sundays. <span class='highlight'>So we did what I wanted in the end</span> and it was really great."
     },
     {
       "num": 5,
       "answer": "B",
-      "script": "Boy: <span class='highlight'>My sister has short hair and she also wears glasses.</span> Fortunately in this picture <span class='highlight'>she doesn't wear this terrible hat</span> that she always wears during the summer months."
+      "script": "Girl: <span class='highlight'>Did you do ice skating, too?</span><br>Boy: <span class='highlight'>No. In fact I haven't tried it at all.</span>"
     },
     {
       "num": 6,
-      "answer": "B",
-      "script": "Girl: <span class='highlight'>How about going to see that new adventure movie tonight?</span><br>Boy: It hasn't got good reviews.<br>Boy: <span class='highlight'>So I guess we ignore the reviews and see the first one.</span>"
+      "answer": "C",
+      "script": "Girl: <span class='highlight'>Maybe a dessert?</span> Don't tell me that someone else has made a dessert?<br>Boy: <span class='highlight'>Dimitra had said that she had made a chocolate cake but she didn't at last. So you can bring this.</span><br>Girl: Great!"
     },
     {
       "num": 7,
       "answer": "B",
-      "script": "Girl: <span class='highlight'>But I'd prefer to go to an island and not to the mountains as we usually do with my parents.</span>"
+      "script": "Man: <span class='highlight'>They will also be selling ice creams during a short, 15-minute interval outside the theatre cafe.</span>"
     }
   ]
 }
