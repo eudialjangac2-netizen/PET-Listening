@@ -5,7 +5,7 @@
   "type": "mcq",
   "rightPanelMode": "image",
   "instruction": "Bạn sẽ nghe 7 đoạn hội thoại ngắn. Với mỗi câu, chọn đáp án đúng A, B hoặc C.",
-  "audio": "test7-part1.mp3",
+  "audio": "audio/test7-part1.mp3",
   "images": ["images/test7-part1.png"],
   "fullScript": [
     "<b>Question 1. Which job has the girl decided to do?</b><br>Boy: Have you thought what job you would like to do?<br>Girl: Mmm, I think that as I'm a very sociable person I could become a shop assistant.<br>Boy: You'd be good at that.<br>Girl: Maybe, but my mum says that kind of work can be quite tiring as I will have to deal with difficult customers sometimes.<br>Boy: Why don't you become a teacher? You're very good at explaining things to others.<br>Girl: Good idea. But I like better to work as a nurse. I enjoy looking after people who are sick. So that's what I'll do.<br>Boy: OK, but I still think that being a teacher would be an excellent job for you.",
