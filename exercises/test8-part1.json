@@ -1,0 +1,60 @@
+
+{
+  "id": "test7-part1",
+  "part": "Part 1",
+  "title": "Simply for PET - Test 7 - Part 1 (Multiple Choice Pictures)",
+  "type": "mcq",
+  "rightPanelMode": "image",
+  "instruction": "Bạn sẽ nghe 7 đoạn hội thoại ngắn. Với mỗi câu, chọn đáp án đúng A, B hoặc C.",
+  "audio": "audio/test7-part1.mp3",
+  "images": [
+    "images/test7-part1-trang1.jpg",
+    "images/test7-part1-trang2.jpg"
+  ],
+  "fullScript": [
+    "<b>Question 1. Which job has the girl decided to do?</b><br>Boy: Have you thought what job you would like to do?<br>Girl: Mmm, I think that as I'm a very sociable person I could become a shop assistant.<br>Boy: You'd be good at that.<br>Girl: Maybe, but my mum says that kind of work can be quite tiring as I will have to deal with difficult customers sometimes.<br>Boy: Why don't you become a teacher? You're very good at explaining things to others.<br>Girl: Good idea. But I like better to work as a nurse. I enjoy looking after people who are sick. So that's what I'll do.<br>Boy: OK, but I still think that being a teacher would be an excellent job for you.",
+    "<b>Question 2. What will the boy order?</b><br>Boy: How about ordering a pizza from the place down the road?<br>Girl: You can order a small pizza if you like but I want only a salad.<br>Boy: Why? Are you on a diet?<br>Girl: No, but I don't like the pizza from this place. I only prefer their burgers.<br>Boy: So, do you want to order burgers and chips for both of us?<br>Girl: Now that I think the last time I ate a burger from that place it wasn't well cooked. So just a salad.<br>Boy: OK then! I'll take my first choice.",
+    "<b>Question 3. Which activity does the girl not do anymore?</b><br>Boy: I want to start a new hobby. I was thinking about table tennis. I've seen you playing and I think it's quite interesting.<br>Girl: Although I've given up as I don't have enough time to play anymore I still think that it's worth trying it. I joined the school's volleyball team three weeks ago and I spend my whole time in practising for next Sunday's match.<br>Boy: It's a shame you were pretty good. Do you still have guitar lessons? Or you've stopped them as well?<br>Girl: No. I didn't need to as guitar lessons are once a week and last only an hour.",
+    "<b>Question 4. What does the boy want to buy tomorrow?</b><br>Boy: Hi Maria. I'm calling you to ask you to go shopping tomorrow morning. I need to help me buy a new coat as next month I'll go on a school trip to Iceland. I had also thought to buy a new scarf and gloves but my mum said to take my brother's ones. Although I like his scarf and I'll take it with me, his gloves aren't my size. Mum said that she will buy me a new pair that she had seen online. So please can we meet tomorrow at the big department store after school? You always help me to buy clothes that suit me fine.",
+    "<b>Question 5. Which is the boy's sister?</b><br>Girl: Who is your sister in this photo? Is she the one with long, dark hair?<br>Boy: No. My sister has short hair and she also wears glasses. Fortunately in this picture she doesn't wear this terrible hat that she always wears during the summer months. I tell her that it doesn't suit her and that it's very old-fashioned but she keeps saying that it protects her head from sun.<br>Girl: Anyway I can see her now and she's very beautiful.",
+    "<b>Question 6. What sort of film will they see?</b><br>Girl: How about going to see that new adventure movie tonight?<br>Boy: It hasn't got good reviews. I read that the acting isn't that great.<br>Girl: There's also the new movie with Matt Dylan at the same cinema. That might be good.<br>Boy: You know I'm not keen on romantic films. You can go and see that with Lorna. Any good detective movies on?<br>Girl: There's one at the Odeon. But I think we have seen it. You know the one with detective Purcell?<br>Boy: Oh, that? You're right. So I guess we ignore the reviews and see the first one.",
+    "<b>Question 7. Where does the girl want to go on holiday?</b><br>Boy: Where do you go on holiday this summer?<br>Girl: I don't know. But I'd prefer to go to an island and not to the mountains as we usually do with my parents. My mum says that because we live near the sea she needs a change on her holiday so we always go to the mountains and sleep in tents or to big cities and visit museums all the time. I don't like either of them."
+  ],
+  "questions": [
+    {
+      "num": 1,
+      "answer": "C",
+      "script": "Girl: <span class='highlight'>But I like better to work as a nurse. I enjoy looking after people who are sick. So that's what I'll do.</span>"
+    },
+    {
+      "num": 2,
+      "answer": "B",
+      "script": "Boy: <span class='highlight'>How about ordering a pizza from the place down the road?</span><br>Boy: OK then! <span class='highlight'>I'll take my first choice.</span>"
+    },
+    {
+      "num": 3,
+      "answer": "A",
+      "script": "Boy: I was thinking about table tennis. I've seen you playing and I think it's quite interesting.<br>Girl: <span class='highlight'>Although I've given up as I don't have enough time to play anymore</span> I still think that it's worth trying it."
+    },
+    {
+      "num": 4,
+      "answer": "B",
+      "script": "Boy: <span class='highlight'>I need to help me buy a new coat as next month I'll go on a school trip to Iceland.</span>"
+    },
+    {
+      "num": 5,
+      "answer": "B",
+      "script": "Boy: <span class='highlight'>My sister has short hair and she also wears glasses.</span> Fortunately in this picture <span class='highlight'>she doesn't wear this terrible hat</span> that she always wears during the summer months."
+    },
+    {
+      "num": 6,
+      "answer": "B",
+      "script": "Girl: <span class='highlight'>How about going to see that new adventure movie tonight?</span><br>Boy: It hasn't got good reviews.<br>Boy: <span class='highlight'>So I guess we ignore the reviews and see the first one.</span>"
+    },
+    {
+      "num": 7,
+      "answer": "B",
+      "script": "Girl: <span class='highlight'>But I'd prefer to go to an island and not to the mountains as we usually do with my parents.</span>"
+    }
+  ]
+}
