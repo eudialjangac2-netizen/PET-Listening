@@ -6,11 +6,8 @@
 
   const FullTest = {};
 
-  const TEACHER_NAME = "GVPET72";
-  const TEACHER_CODE = "72GRADEBPET";
-  // ⚠️ Webhook dùng theo ghi chú "dùng chung toàn hệ thống" — ĐỐI CHIẾU LẠI với
-  // đúng giá trị SHEET_WEBHOOK_URL hiện có trong config.js thật trên GitHub trước khi deploy.
-  const WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbwriNrQ7B7sLQqb5pOIGkFk8mOsrOmS1aAvZJ4m6jS3VWreAtcG_x2d6ToSnOF8mdmfrg/exec";
+  // Dùng chung webhook trong config.js (cùng Sheet với bài thường và tab "MÃ HS")
+  const WEBHOOK_URL = SHEET_WEBHOOK_URL;
 
   // Bảng quy đổi CHÍNH THỨC Cambridge PET Listening (0-25 câu đúng -> PET Score /170)
   // Chỉ áp dụng khi Full Test có ĐỦ 25 câu (đủ cả 4 Part) — chọn ít hơn thì không quy đổi.
@@ -110,7 +107,7 @@
       ex.html = result.html;
       ex.questions = result.questions;
       ex.layout = result.layout;
-      result.questions.forEach(q => { q.partLabel = ex.data.part || ex.data.id; });
+      result.questions.forEach(q => { q.partLabel = ex.data.part || ex.data.id; q.exerciseId = ex.id; });
       cursor += result.questions.length;
       allQuestions = allQuestions.concat(result.questions);
     });
@@ -134,7 +131,8 @@
   function wireLoginForm() {
     document.getElementById("ftStartBtn").addEventListener("click", handleLogin);
     document.getElementById("ftStudentCode").addEventListener("input", (e) => {
-      const isGV = e.target.value.trim().toUpperCase() === TEACHER_NAME;
+      const v = e.target.value.trim();
+      const isGV = v !== "" && !looksLikeStudentCode(v);
       document.getElementById("ftPassGroup").style.display = isGV ? "" : "none";
     });
   }
@@ -147,12 +145,22 @@
 
     if (!codeInput) { alert("Vui lòng nhập Mã học sinh!"); return; }
 
-    if (codeInput.toUpperCase() === TEACHER_NAME) {
-      if (accessInput !== TEACHER_CODE) { errEl.textContent = "❌ Mật khẩu giáo viên không đúng."; return; }
+    if (!looksLikeStudentCode(codeInput)) {
+      if (!accessInput) { errEl.textContent = "Nhập mật khẩu giáo viên."; return; }
+      const gbtn = document.getElementById("ftStartBtn");
+      if (gbtn.disabled) return;
+      gbtn.disabled = true;
+      errEl.textContent = "⏳ Đang kiểm tra...";
+      let t = null;
+      try { t = await lookupTeacher(codeInput, accessInput); }
+      catch (err) { errEl.textContent = HS_NO_CONNECT; gbtn.disabled = false; return; }
+      gbtn.disabled = false;
+      if (!t) { errEl.textContent = GV_WRONG; return; }
+      errEl.textContent = "";
       isTeacher = true;
       antiCheatBypassed = true;
-      studentName = "Giáo viên (QA)";
-      studentCodeUsed = codeInput;
+      studentName = t.name + " (QA)";
+      studentCodeUsed = "";
       document.getElementById("ftTeacherBar").style.display = "flex";
       document.body.classList.add("ft-teacher");
       startApp();
@@ -513,7 +521,7 @@
       if (ok) { correctCount++; }
       else if (q.subskill) { subskillWrongCount[q.subskill] = (subskillWrongCount[q.subskill] || 0) + 1; }
       perQuestionResult.push({
-        globalIndex: q.globalIndex, localId: q.localId, partLabel: q.partLabel, subskill: q.subskill,
+        globalIndex: q.globalIndex, localId: q.localId, partLabel: q.partLabel, exerciseId: q.exerciseId, subskill: q.subskill,
         isCorrect: ok, status: ok ? "correct" : (isMissing ? "missing" : "wrong"),
         correctReason: ok ? q.correctReason : null,
       });
@@ -555,7 +563,7 @@
         studentName: studentName + (isTeacher ? " [TEST]" : ""),
         testName: testLabel,
         submittedAt: now.toLocaleString("vi-VN"),
-        wrongItems: wrongItems.map(w => ({ partLabel: w.partLabel, localId: w.localId, globalIndex: w.globalIndex, subskill: w.subskill || "-" })),
+        wrongItems: wrongItems.map(w => ({ partLabel: w.partLabel, exerciseId: w.exerciseId, localId: w.localId, globalIndex: w.globalIndex, subskill: w.subskill || "-" })),
       });
     }
 
@@ -572,6 +580,7 @@
       scoreBand: isFullListening ? `PET Score: ${petScore}/170` : "Không đủ 25 câu - chưa quy đổi",
       weakestSubskills: weakest.join("; ") || "-",
       weakPartIds: weakPartIds.join(","),
+      partScores: JSON.stringify(exercises.map(e => ({ id: e.id, c: e.questions.filter(q => q.isCorrect(q.getValue())).length, t: e.questions.length }))),
       partsStatusSummary: partsStatusSummary,
       tabSwitchCount: tabSwitchCount,
       durationUsed: durationUsedText,
