@@ -341,7 +341,7 @@ function setWatermark(text){
   const svg=`<svg xmlns='http://www.w3.org/2000/svg' width='340' height='170'><text x='10' y='90' font-size='15' fill='rgba(44,74,99,0.06)' font-family='sans-serif' transform='rotate(-25 170 85)'>${safe}</text></svg>`;
   document.body.style.backgroundImage=`url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
 }
-function logToSheet(p){ try{ fetch(SHEET_WEBHOOK_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(p)}).catch(()=>{}); }catch(e){} }
+function logToSheet(p){ try{ if(currentUser&&currentUser.code&&!p.studentCode)p.studentCode=currentUser.code; fetch(SHEET_WEBHOOK_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(p)}).catch(()=>{}); }catch(e){} }
 function displayBase(){ const m=(exercise.id||'').match(/^test(\d+)-part(\d+)$/i); return m?`Test ${m[1]} - Part ${m[2]}`:exercise.part; }
 function basePayload(){
   return { studentName:(isTeacher()?'[TEST] ':'')+currentUser.name, userType:currentUser.type,
@@ -361,7 +361,8 @@ async function loadAll(id){
 
 /* ---------- Đăng nhập ---------- */
 function toggleTeacherPass() {
-  const isGV = document.getElementById('login-code').value.trim().toUpperCase() === TEACHER_NAME_KEY;
+  const v = document.getElementById('login-code').value.trim();
+  const isGV = v !== '' && !looksLikeStudentCode(v);
   document.getElementById('login-pass').style.display = isGV ? '' : 'none';
 }
 
@@ -371,9 +372,19 @@ async function doLogin(e) {
   if (loggingIn) return false;
   const code = normalizeStudentCode(document.getElementById('login-code').value);
   const errEl = document.getElementById('login-error');
-  if (code === TEACHER_NAME_KEY) {
-    if (document.getElementById('login-pass').value.trim() !== TEACHER_CODE_KEY) { errEl.textContent = "❌ Mật khẩu giáo viên không đúng."; return false; }
-    currentUser = { type: 'teacher', name: code };
+  if (!looksLikeStudentCode(code)) {
+    const raw = document.getElementById('login-code').value.trim();
+    const pass = document.getElementById('login-pass').value.trim();
+    if (!raw) { return false; }
+    if (!pass) { errEl.textContent = "Nhập mật khẩu giáo viên."; return false; }
+    loggingIn = true;
+    errEl.textContent = "⏳ Đang kiểm tra...";
+    let t = null;
+    try { t = await lookupTeacher(raw, pass); }
+    catch (err) { errEl.textContent = HS_NO_CONNECT; return false; }
+    finally { loggingIn = false; }
+    if (!t) { errEl.textContent = GV_WRONG; return false; }
+    currentUser = { type: 'teacher', name: t.name, code: '', classes: t.classes };
   } else {
     loggingIn = true;
     errEl.textContent = "⏳ Đang kiểm tra mã...";
