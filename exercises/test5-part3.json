@@ -1,0 +1,64 @@
+{
+  "id": "test5-part3",
+  "part": "Part 3",
+  "title": "Simply for PET - Test 5 - Part 3 (Gap Fill)",
+  "type": "gapfill",
+  "instruction": "Nghe và điền một hoặc hai từ, một số, một ngày hoặc một giờ vào mỗi chỗ trống.",
+  "audio": "audio/test5-part3.mp3",
+  "noteTitle": "Radio Presenter",
+  "fullScript": [
+    "<b>Questions 14-19.</b><br>Man: Good morning, thanks for inviting me to come and talk to you all today. I have been a radio presenter for ten years now. I started doing DJ work for the university radio station. Strangely I wasn't studying music or art, <span class='highlight'>in fact I was a history student</span> but I've always loved music.<br><br>I do the breakfast show Monday to Friday. I start at 6 am and I'm not much of a breakfast person so I don't eat before the show. Everyone eats and drinks loads of strong coffee but <span class='highlight'>I'm a tea man myself. One big cup and then I'm ready to start.</span> Once I finish the show at ten I have my breakfast then and a glass of juice.<br><br>I love my job because I get to play great music. <span class='highlight'>The best thing of all is when I get to do interviews.</span> I've met some amazing people, some of them famous and some of them just ordinary people who have done wonderful things.<br><br>Unfortunately I have made myself look silly a few times. My memory isn't that good. It's not that I forget dates or times or anything like that but <span class='highlight'>once in the middle of talking to a politician I forgot their name.</span> That was not good!<br><br>I had never thought that I would have a successful career as a radio presenter when I was at university. I was always interested in teaching or acting but <span class='highlight'>if I changed careers now I would definitely be a reporter</span> of some kind as I love talking to people.<br><br>Well, that's a little bit about me. If any of you are free this weekend and aren't too busy studying or going to clubs, why not come and see me at a charity event I am doing at <span class='highlight'>Hatfield House</span>? If you want to make a note of that it's spelt, H-A-T-F-I-E-L-D House. I hope to see some of you there."
+  ],
+  "questions": [
+    {
+      "num": 14,
+      "label": "At university Jack studied (14) ___.",
+      "acceptedAnswers": [
+        "history"
+      ],
+      "script": "I started doing DJ work for the university radio station. Strangely I wasn't studying music or art, <span class='highlight'>in fact I was a history student</span> but I've always loved music."
+    },
+    {
+      "num": 15,
+      "label": "Before the show Jack drinks (15) ___.",
+      "acceptedAnswers": [
+        "tea"
+      ],
+      "script": "Everyone eats and drinks loads of strong coffee but <span class='highlight'>I'm a tea man myself. One big cup and then I'm ready to start.</span>"
+    },
+    {
+      "num": 16,
+      "label": "Jack's favourite part of the job is (16) ___.",
+      "acceptedAnswers": [
+        "interviews",
+        "doing interviews"
+      ],
+      "script": "I love my job because I get to play great music. <span class='highlight'>The best thing of all is when I get to do interviews.</span> I've met some amazing people, some of them famous and some of them just ordinary people who have done wonderful things."
+    },
+    {
+      "num": 17,
+      "label": "Jack was embarrassed when he couldn't remember a (17) ___.",
+      "acceptedAnswers": [
+        "name",
+        "politician's name"
+      ],
+      "script": "My memory isn't that good. It's not that I forget dates or times or anything like that but <span class='highlight'>once in the middle of talking to a politician I forgot their name.</span> That was not good!"
+    },
+    {
+      "num": 18,
+      "label": "If Jack wasn't a radio presenter he would be a (18) ___.",
+      "acceptedAnswers": [
+        "reporter"
+      ],
+      "script": "I was always interested in teaching or acting but <span class='highlight'>if I changed careers now I would definitely be a reporter</span> of some kind as I love talking to people."
+    },
+    {
+      "num": 19,
+      "label": "Jack will be doing a charity show at (19) ___ at the weekend.",
+      "acceptedAnswers": [
+        "Hatfield House"
+      ],
+      "script": "Why not come and see me at a charity event I am doing at <span class='highlight'>Hatfield House</span>? If you want to make a note of that it's spelt, H-A-T-F-I-E-L-D House."
+    }
+  ]
+}
